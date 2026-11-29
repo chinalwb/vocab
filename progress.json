@@ -13230,6 +13230,13 @@
     "peek": false,
     "via": "review",
     "ex": "Could you pull up this user's orders from last week?"
+   },
+   {
+    "t": 1795958842228,
+    "ok": false,
+    "peek": true,
+    "via": "entry",
+    "ex": "Could you pull up this user's orders since last week?"
    }
   ],
   "against": [
@@ -14150,7 +14157,12 @@
  "history": [
   {
    "a": "since-vs-from-last-week",
-   "t": 1795957890944,
+   "t": 1795958838988,
+   "via": "entry"
+  },
+  {
+   "a": "better-way-to-say",
+   "t": 1795958833212,
    "via": "entry"
   },
   {
@@ -14216,11 +14228,6 @@
   {
    "a": "stacked-prepositions",
    "t": 1795957855587,
-   "via": "entry"
-  },
-  {
-   "a": "better-way-to-say",
-   "t": 1795957854167,
    "via": "entry"
   },
   {
