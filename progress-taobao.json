@@ -74,8 +74,8 @@
    "t": 1795344690738
   },
   "s-have-to-past": {
-   "s": "review",
-   "t": 1794916352297
+   "s": "test",
+   "t": 1795934827097
   },
   "s-did-have-base": {
    "s": "test",
@@ -253,11 +253,11 @@
   },
   "s-have-to-past": {
    "ease": 1.42,
-   "interval": 3,
-   "reps": 2,
+   "interval": 4,
+   "reps": 3,
    "lapses": 2,
-   "due": 20786,
-   "t": 1795699983358
+   "due": 20790,
+   "t": 1795934826416
   },
   "s-did-have-base": {
    "ease": 2.5,
@@ -3036,6 +3036,13 @@
     "peek": false,
     "via": "review",
     "ex": "We couldn't repair the car ourselves. We had to take it to a garage."
+   },
+   {
+    "t": 1795934826415,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "We couldn't find our way back to the campsite. We had to ask a local family for help."
    }
   ],
   "s-did-have-base": [
@@ -3268,6 +3275,13 @@
     "peek": false,
     "via": "review",
     "ex": "It’s time the meeting ended."
+   },
+   {
+    "t": 1795934837984,
+    "ok": false,
+    "peek": false,
+    "via": "review",
+    "ex": "It’s time the government did something about the problem."
    }
   ],
   "s-should-had-better": [
@@ -3552,6 +3566,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-its-time-past",
+   "t": 1795934827259,
+   "via": "review"
+  },
+  {
    "a": "s-have-to-past",
    "t": 1795934799745,
    "via": "review"
@@ -3599,11 +3618,6 @@
   {
    "a": "s-should-had-better",
    "t": 1795838754340,
-   "via": "review"
-  },
-  {
-   "a": "s-its-time-past",
-   "t": 1795838738533,
    "via": "review"
   },
   {
