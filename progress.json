@@ -14142,6 +14142,31 @@
  },
  "history": [
   {
+   "a": "proponent",
+   "t": 1795923889981,
+   "via": "entry"
+  },
+  {
+   "a": "supersede",
+   "t": 1795923888468,
+   "via": "entry"
+  },
+  {
+   "a": "defer",
+   "t": 1795923886898,
+   "via": "entry"
+  },
+  {
+   "a": "convoluted",
+   "t": 1795923876774,
+   "via": "entry"
+  },
+  {
+   "a": "for-what-its-worth",
+   "t": 1795923874485,
+   "via": "entry"
+  },
+  {
    "a": "stall",
    "t": 1795862015727,
    "via": "review"
@@ -14615,31 +14640,6 @@
    "a": "s-share-on-wechat",
    "t": 1793178112297,
    "via": "entry"
-  },
-  {
-   "a": "independent",
-   "t": 1793152866481,
-   "via": "entry"
-  },
-  {
-   "a": "that-said",
-   "t": 1793150096311,
-   "via": "review"
-  },
-  {
-   "a": "t-came-out-of",
-   "t": 1793149343878,
-   "via": "review"
-  },
-  {
-   "a": "s-skills-refresh",
-   "t": 1793149078960,
-   "via": "review"
-  },
-  {
-   "a": "s-play-it-safe",
-   "t": 1793148986903,
-   "via": "review"
   }
  ],
  "historyClearAt": 0,
