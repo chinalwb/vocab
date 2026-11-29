@@ -317,19 +317,19 @@
   },
   "s-weight-gain": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20786,
-   "t": 1795838818814
+   "due": 20789,
+   "t": 1795935413337
   },
   "s-cannot-ignore": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20786,
-   "t": 1795874328503
+   "due": 20789,
+   "t": 1795935428705
   },
   "s-as-long-as": {
    "ease": 2.5,
@@ -3556,6 +3556,13 @@
     "peek": false,
     "via": "review",
     "ex": "If too many calories and too much sugar are consumed, they will cause weight gain and tooth decay, thereby affecting our lives."
+   },
+   {
+    "t": 1795935413336,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If fast food is eaten every day, it will cause weight gain and other health problems."
    }
   ],
   "s-cannot-ignore": [
@@ -3582,6 +3589,20 @@
    },
    {
     "t": 1795874328501,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Despite the fact that smartphones have a lot of benefits, we cannot ignore their negative effects."
+   },
+   {
+    "t": 1795935421121,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Despite the fact that chocolate has a lot of benefits, we cannot ignore its negative effects."
+   },
+   {
+    "t": 1795935428704,
     "ok": true,
     "peek": false,
     "via": "review",
@@ -3636,6 +3657,16 @@
  "favs": {},
  "history": [
   {
+   "a": "s-as-long-as",
+   "t": 1795935430360,
+   "via": "review"
+  },
+  {
+   "a": "s-cannot-ignore",
+   "t": 1795935414014,
+   "via": "review"
+  },
+  {
    "a": "s-weight-gain",
    "t": 1795935221363,
    "via": "review"
@@ -3669,16 +3700,6 @@
    "a": "a-chocolate",
    "t": 1795874547302,
    "via": "entry"
-  },
-  {
-   "a": "s-as-long-as",
-   "t": 1795874329264,
-   "via": "review"
-  },
-  {
-   "a": "s-cannot-ignore",
-   "t": 1795874262508,
-   "via": "review"
   },
   {
    "a": "a-iceland",
