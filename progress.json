@@ -14149,6 +14149,11 @@
  },
  "history": [
   {
+   "a": "agonize-over",
+   "t": 1795928284770,
+   "via": "entry"
+  },
+  {
    "a": "advent",
    "t": 1795928272092,
    "via": "entry"
@@ -14156,11 +14161,6 @@
   {
    "a": "proponent",
    "t": 1795928248821,
-   "via": "entry"
-  },
-  {
-   "a": "agonize-over",
-   "t": 1795923941699,
    "via": "entry"
   },
   {
