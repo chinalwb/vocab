@@ -309,11 +309,11 @@
   },
   "s-too-many-too-much": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20786,
-   "t": 1795838805651
+   "due": 20789,
+   "t": 1795935220502
   },
   "s-weight-gain": {
    "ease": 2.5,
@@ -3470,6 +3470,20 @@
     "peek": false,
     "via": "review",
     "ex": "If too many snacks and too much juice are brought to the class party, there may be a lot left over."
+   },
+   {
+    "t": 1795935208817,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If too many calories and too much sugar are consumed, they will cause weight gain and tooth decay, thereby affecting our lives."
+   },
+   {
+    "t": 1795935220501,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If too many snacks and too much juice are brought to the class party, there may be a lot left over."
    }
   ],
   "s-weight-gain": [
@@ -3535,6 +3549,13 @@
     "peek": false,
     "via": "review",
     "ex": "If more calories are consumed than the body needs over time, this may cause weight gain and make some activities harder."
+   },
+   {
+    "t": 1795935235821,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If too many calories and too much sugar are consumed, they will cause weight gain and tooth decay, thereby affecting our lives."
    }
   ],
   "s-cannot-ignore": [
@@ -3615,6 +3636,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-weight-gain",
+   "t": 1795935221363,
+   "via": "review"
+  },
+  {
    "a": "s-too-many-too-much",
    "t": 1795935196108,
    "via": "review"
@@ -3663,11 +3689,6 @@
    "a": "a-earthquake",
    "t": 1795861359140,
    "via": "entry"
-  },
-  {
-   "a": "s-weight-gain",
-   "t": 1795838806284,
-   "via": "review"
   },
   {
    "a": "s-ing-subject",
