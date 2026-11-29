@@ -285,11 +285,11 @@
   },
   "s-its-time-past": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20786,
-   "t": 1795838753553
+   "due": 20789,
+   "t": 1795935074211
   },
   "s-should-had-better": {
    "ease": 1.96,
@@ -3296,6 +3296,13 @@
     "peek": false,
     "via": "review",
     "ex": "It’s time the government did something about the problem."
+   },
+   {
+    "t": 1795935074210,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "It’s time you took those books back to the library."
    }
   ],
   "s-should-had-better": [
@@ -3580,6 +3587,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-should-had-better",
+   "t": 1795935085322,
+   "via": "review"
+  },
+  {
    "a": "s-its-time-past",
    "t": 1795935032244,
    "via": "entry"
@@ -3627,11 +3639,6 @@
   {
    "a": "s-chocolate-contains",
    "t": 1795838766737,
-   "via": "review"
-  },
-  {
-   "a": "s-should-had-better",
-   "t": 1795838754340,
    "via": "review"
   },
   {
