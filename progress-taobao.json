@@ -294,10 +294,10 @@
   "s-should-had-better": {
    "ease": 1.96,
    "interval": 1,
-   "reps": 0,
+   "reps": 1,
    "lapses": 1,
-   "due": 20786,
-   "t": 1795838765208
+   "due": 20787,
+   "t": 1795935153690
   },
   "s-chocolate-contains": {
    "ease": 2.5,
@@ -3361,6 +3361,13 @@
     "peek": false,
     "via": "review",
     "ex": "Thank you for coming to see us. You should come more often."
+   },
+   {
+    "t": 1795935153689,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Thank you for playing football with us today. You should join us more often."
    }
   ],
   "s-chocolate-contains": [
@@ -3594,6 +3601,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-chocolate-contains",
+   "t": 1795935154418,
+   "via": "review"
+  },
+  {
    "a": "s-should-had-better",
    "t": 1795935085322,
    "via": "review"
@@ -3641,11 +3653,6 @@
   {
    "a": "s-too-many-too-much",
    "t": 1795838784771,
-   "via": "review"
-  },
-  {
-   "a": "s-chocolate-contains",
-   "t": 1795838766737,
    "via": "review"
   },
   {
