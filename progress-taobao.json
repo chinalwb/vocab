@@ -301,11 +301,11 @@
   },
   "s-chocolate-contains": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20786,
-   "t": 1795838784084
+   "due": 20789,
+   "t": 1795935195399
   },
   "s-too-many-too-much": {
    "ease": 2.5,
@@ -3412,6 +3412,20 @@
     "peek": false,
     "via": "review",
     "ex": "Yogurt contains a small amount of fat, which gives the body energy."
+   },
+   {
+    "t": 1795935177594,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Chocolate contains a small amount of caffeine, which is helpful for increasing alertness."
+   },
+   {
+    "t": 1795935195398,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Yogurt contains a small amount of fat, which gives the body energy."
    }
   ],
   "s-too-many-too-much": [
@@ -3601,6 +3615,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-too-many-too-much",
+   "t": 1795935196108,
+   "via": "review"
+  },
+  {
    "a": "s-chocolate-contains",
    "t": 1795935154418,
    "via": "review"
@@ -3648,11 +3667,6 @@
   {
    "a": "s-weight-gain",
    "t": 1795838806284,
-   "via": "review"
-  },
-  {
-   "a": "s-too-many-too-much",
-   "t": 1795838784771,
    "via": "review"
   },
   {
