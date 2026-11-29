@@ -3289,6 +3289,13 @@
     "peek": false,
     "via": "review",
     "ex": "It’s time the government did something about the problem."
+   },
+   {
+    "t": 1795934970824,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "It’s time the government did something about the problem."
    }
   ],
   "s-should-had-better": [
@@ -3574,8 +3581,8 @@
  "history": [
   {
    "a": "s-its-time-past",
-   "t": 1795934923515,
-   "via": "review"
+   "t": 1795934973223,
+   "via": "entry"
   },
   {
    "a": "s-have-to-past",
