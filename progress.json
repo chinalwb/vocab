@@ -11299,6 +11299,13 @@
     "peek": false,
     "via": "review",
     "ex": "There was an agonizing wait for the test results."
+   },
+   {
+    "t": 1795923946730,
+    "ok": false,
+    "peek": true,
+    "via": "entry",
+    "ex": "I agonized for weeks over whether to accept the offer."
    }
   ],
   "practitioner": [
@@ -14142,8 +14149,18 @@
  },
  "history": [
   {
+   "a": "agonize-over",
+   "t": 1795923941699,
+   "via": "entry"
+  },
+  {
    "a": "proponent",
-   "t": 1795923889981,
+   "t": 1795923940835,
+   "via": "entry"
+  },
+  {
+   "a": "advent",
+   "t": 1795923928571,
    "via": "entry"
   },
   {
@@ -14379,11 +14396,6 @@
   {
    "a": "tend-lean-focus",
    "t": 1794969743817,
-   "via": "entry"
-  },
-  {
-   "a": "advent",
-   "t": 1794907565684,
    "via": "entry"
   },
   {
@@ -14634,11 +14646,6 @@
   {
    "a": "g4-these-those-plurals",
    "t": 1793186965629,
-   "via": "entry"
-  },
-  {
-   "a": "s-share-on-wechat",
-   "t": 1793178112297,
    "via": "entry"
   }
  ],
