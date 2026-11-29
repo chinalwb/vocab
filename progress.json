@@ -14149,6 +14149,21 @@
  },
  "history": [
   {
+   "a": "coalesce",
+   "t": 1795931478995,
+   "via": "entry"
+  },
+  {
+   "a": "recon",
+   "t": 1795931478528,
+   "via": "entry"
+  },
+  {
+   "a": "open-adj",
+   "t": 1795931475742,
+   "via": "entry"
+  },
+  {
    "a": "agonize-over",
    "t": 1795928284770,
    "via": "entry"
@@ -14216,11 +14231,6 @@
   {
    "a": "news-outlets",
    "t": 1795704890121,
-   "via": "entry"
-  },
-  {
-   "a": "open-adj",
-   "t": 1795704887544,
    "via": "entry"
   },
   {
@@ -14414,11 +14424,6 @@
    "via": "entry"
   },
   {
-   "a": "coalesce",
-   "t": 1794272219867,
-   "via": "entry"
-  },
-  {
    "a": "s-any-errors-spot",
    "t": 1794152730176,
    "via": "entry"
@@ -14456,11 +14461,6 @@
   {
    "a": "hold-on",
    "t": 1793879038057,
-   "via": "entry"
-  },
-  {
-   "a": "recon",
-   "t": 1793879027792,
    "via": "entry"
   },
   {
