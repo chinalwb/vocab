@@ -334,10 +334,10 @@
   "s-as-long-as": {
    "ease": 1.96,
    "interval": 1,
-   "reps": 0,
+   "reps": 1,
    "lapses": 1,
-   "due": 20787,
-   "t": 1795935483316
+   "due": 20788,
+   "t": 1796043527723
   }
  },
  "newDay": 0,
@@ -3770,6 +3770,13 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, consuming chocolate is fine, as long as we do not eat too much."
+   },
+   {
+    "t": 1796043524932,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, playing video games is fine, as long as we do not play for too long."
    }
   ]
  },
