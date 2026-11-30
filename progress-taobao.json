@@ -98,16 +98,16 @@
    "t": 1796043420766
   },
   "s-too-many-too-much": {
-   "s": "review",
-   "t": 1795838500061
+   "s": "test",
+   "t": 1796043441964
   },
   "s-weight-gain": {
-   "s": "review",
-   "t": 1795838736188
+   "s": "test",
+   "t": 1796043457546
   },
   "s-cannot-ignore": {
-   "s": "review",
-   "t": 1795873977729
+   "s": "test",
+   "t": 1796043479945
   },
   "s-as-long-as": {
    "s": "review",
@@ -309,27 +309,27 @@
   },
   "s-too-many-too-much": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20789,
-   "t": 1795935220502
+   "due": 20795,
+   "t": 1796043441623
   },
   "s-weight-gain": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20789,
-   "t": 1795935413337
+   "due": 20795,
+   "t": 1796043457017
   },
   "s-cannot-ignore": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20789,
-   "t": 1795935428705
+   "due": 20795,
+   "t": 1796043479458
   },
   "s-as-long-as": {
    "ease": 1.96,
@@ -3547,6 +3547,13 @@
     "peek": false,
     "via": "review",
     "ex": "If too many calories and too much sugar are consumed, they will cause weight gain and tooth decay, thereby affecting our lives."
+   },
+   {
+    "t": 1796043441622,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If too many snacks and too much juice are brought to the class party, there may be a lot left over."
    }
   ],
   "s-weight-gain": [
@@ -3626,6 +3633,20 @@
     "peek": false,
     "via": "review",
     "ex": "If fast food is eaten every day, it will cause weight gain and other health problems."
+   },
+   {
+    "t": 1796043449574,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If too many calories and too much sugar are consumed, they will cause weight gain and tooth decay, thereby affecting our lives."
+   },
+   {
+    "t": 1796043457010,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If fast food is eaten every day, it will cause weight gain and other health problems."
    }
   ],
   "s-cannot-ignore": [
@@ -3666,6 +3687,20 @@
    },
    {
     "t": 1795935428704,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Despite the fact that smartphones have a lot of benefits, we cannot ignore their negative effects."
+   },
+   {
+    "t": 1796043469008,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Despite the fact that chocolate has a lot of benefits, we cannot ignore its negative effects."
+   },
+   {
+    "t": 1796043479457,
     "ok": true,
     "peek": false,
     "via": "review",
@@ -3728,11 +3763,33 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, playing video games is fine, as long as we do not play for too long."
+   },
+   {
+    "t": 1796043501403,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, consuming chocolate is fine, as long as we do not eat too much."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-as-long-as",
+   "t": 1796043480111,
+   "via": "review"
+  },
+  {
+   "a": "s-cannot-ignore",
+   "t": 1796043457710,
+   "via": "review"
+  },
+  {
+   "a": "s-weight-gain",
+   "t": 1796043442132,
+   "via": "review"
+  },
   {
    "a": "s-too-many-too-much",
    "t": 1796043420930,
@@ -3756,21 +3813,6 @@
   {
    "a": "s-have-to-past",
    "t": 1796043353229,
-   "via": "review"
-  },
-  {
-   "a": "s-as-long-as",
-   "t": 1795935430360,
-   "via": "review"
-  },
-  {
-   "a": "s-cannot-ignore",
-   "t": 1795935414014,
-   "via": "review"
-  },
-  {
-   "a": "s-weight-gain",
-   "t": 1795935221363,
    "via": "review"
   },
   {
