@@ -5,7 +5,7 @@
   python build.py --artifact out.html   -> also write the body-only variant used
                                            when publishing as a Claude artifact
   python build.py --src users/taobao -> a student's notebook: reads its vocabulary.md and
-                                           site.json (and essays.md, if any), writes the page next to them
+                                           site.json (and essays.md / speaking.md, if any), writes the page next to them
   python build.py --pending             -> list the 待补充 items no entry answers yet (reads origin/progress)
 Every run also writes data.json + meta.json, which the Android app (android/)
 fetches from Pages.
@@ -22,7 +22,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).parent
 LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
-GROUP_ORDER = LEVELS + ["TERM", "IELTS", "GRAMMAR", "SENTENCE", "KNOWLEDGE", "G3", "G4", "G5", "G6", "COLLOC", "ESSAY", "PRACTICE", "SELFTEST"]
+GROUP_ORDER = LEVELS + ["TERM", "IELTS", "GRAMMAR", "SENTENCE", "KNOWLEDGE", "G3", "G4", "G5", "G6", "COLLOC", "ESSAY", "TALK", "PRACTICE", "SELFTEST"]
 SCHEMA = 1  # bump when data.json changes shape in a way the app must know about
 
 # 错题本: a bullet like `- ❌ [介词] **...** —— ...` (or ⚠️) marks a mistake the
@@ -68,6 +68,7 @@ def split_entries(src):
 # 三年级 – 六年级 (用户 2026-10-28): primary-school English by grade
 # IELTS (用户 2026-11-14): words and phrases worth knowing for the exam
 # 文章 (用户 2026-10-31): a whole piece of writing, kept in essays.md, never in vocabulary.md
+# 口语 (用户 2026-12-01): a whole talk, transcribed from a recording, kept in speaking.md; it works like a 文章
 KIND = {"句子": "SENTENCE", "固定搭配": "COLLOC", "自测": "SELFTEST", "语法": "GRAMMAR", "语域": "GRAMMAR", "Knowledge": "KNOWLEDGE",
         "IELTS": "IELTS", "三年级": "G3", "四年级": "G4", "五年级": "G5", "六年级": "G6", "文章": "ESSAY"}
 
@@ -110,9 +111,9 @@ def gloss(raw, level):
     m = re.search(r"^>\s*(.+)$", raw, re.M)
     if m and level == "SENTENCE" and "**我的原句" in raw:
         return m.group(1).strip()
-    # a 文章 previews as its 题目
+    # a 文章 or 口语 previews as its 题目
     m = re.search(r"^\*\*题目[:：]\*\*\s*\n+([^\n*>-][^\n]*)", raw, re.M)
-    if m and level == "ESSAY":
+    if m and level in WHOLE:
         return m.group(1).strip()
     # a 固定搭配 entry previews as the sentence it was met in: its one numbered example
     m = re.search(r"^1\.\s*(.+)$", raw, re.M)
@@ -363,17 +364,22 @@ def toc_numbers(src):
     return {a: int(n) for n, a in re.findall(r"^(\d+)\. \[.*?\]\(#([^)]+)\)\s*$", src, re.M)}
 
 
-def build_entries(src, own=None, essays=False):
-    """[essays]: a student's essays.md (用户 2026-10-31, taobao's): each entry a whole piece of writing,
-    group 文章. They number on their own (its ## 目录) and show no #n, so "no" is None."""
+# a whole piece, file by file: no #n, no stages, 选词-only self-test, 朗读全文 (see template.html WHOLE)
+WHOLE = {"ESSAY": "essays.md", "TALK": "speaking.md"}
+
+
+def build_entries(src, own=None, whole=None):
+    """[whole]: a student's essays.md (用户 2026-10-31, taobao's) → "ESSAY", each entry a whole piece of
+    writing, or speaking.md (用户 2026-12-01) → "TALK", a whole talk. They number on their own (the
+    file's ## 目录) and show no #n, so "no" is None."""
     out = []
     numbers = toc_numbers(src)
     for e in split_entries(src):
         if e["anchor"] not in numbers:
             raise SystemExit(f"{e['anchor']}: missing from ## 目录 — add a 'N. [title](#{e['anchor']})' line")
-        level = "ESSAY" if essays else detect_level(e["title"], e["raw"], own)
-        if (level == "ESSAY") != essays:
-            raise SystemExit(f"{e['anchor']}: a 文章 goes in essays.md, and only 文章 go there")
+        level = whole or detect_level(e["title"], e["raw"], own)
+        if level in WHOLE and level != whole:
+            raise SystemExit(f"{e['anchor']}: a {level} entry goes in {WHOLE[level]}, not in vocabulary.md")
         # 术语 is also the fallback: an entry with no 类型, 词性 or CEFR that lands there is
         # probably a new kind of entry no rule knows yet — say so instead of filing it quietly
         if level == "TERM" and not meta_field(e["raw"], "词性") and not re.search(r"CEFR[:：]", e["raw"]):
@@ -388,7 +394,7 @@ def build_entries(src, own=None, essays=False):
             blocks = ielts_blocks(blocks)
         entry = {
             "anchor": e["anchor"],
-            "no": None if essays else numbers[e["anchor"]],
+            "no": None if whole else numbers[e["anchor"]],
             "title": e["title"],
             "level": level,
             "ipa": meta_field(e["raw"], "音标"),
@@ -411,8 +417,8 @@ def build_entries(src, own=None, essays=False):
                 raise SystemExit(f"{e['anchor']}: 请求 '{req}' is not a request id (6–24 of a–z 0–9)")
             entry["req"] = req
         # its mistakes are tagged in the sentence entries it links to; tagged here too, the 错题本 lists them twice
-        if essays and entry["mistakes"]:
-            raise SystemExit(f"{e['anchor']}: a 文章 carries no ❌ / ⚠️ [类型] tags — they belong in its sentence entries")
+        if whole and entry["mistakes"]:
+            raise SystemExit(f"{e['anchor']}: a 文章 / 口语 carries no ❌ / ⚠️ [类型] tags — they belong in its sentence entries")
         # lets the app tell an edited entry from an untouched one between fetches
         entry["hash"] = digest(entry)
         # derived from the text, so outside the hash: the older reading notes keep theirs
@@ -652,15 +658,15 @@ def main():
     # 待补充 (用户 2026-11-18): the 新建 button and the pending items; only my notebook by default
     site["requests"] = site.get("requests", src == ROOT)
     entries = build_entries((src / "vocabulary.md").read_text(encoding="utf-8"), own)
-    essay_md = src / "essays.md"
-    if essay_md.exists():
-        entries += build_entries(essay_md.read_text(encoding="utf-8"), own, essays=True)
+    for level, name in WHOLE.items():
+        if (src / name).exists():
+            entries += build_entries((src / name).read_text(encoding="utf-8"), own, whole=level)
     dup = {e["anchor"] for e in entries if sum(x["anchor"] == e["anchor"] for x in entries) > 1}
     reqs = [e["req"] for e in entries if e.get("req")]
     if len(reqs) != len(set(reqs)):
         raise SystemExit(f"one 请求 id on two entries: {sorted({r for r in reqs if reqs.count(r) > 1})}")
     if dup:
-        raise SystemExit(f"anchors used twice across vocabulary.md and essays.md: {sorted(dup)}")
+        raise SystemExit(f"anchors used twice across vocabulary.md, essays.md and speaking.md: {sorted(dup)}")
     read_md = src / "readlist.md"
     reads = build_reads(read_md.read_text(encoding="utf-8")) if read_md.exists() else []
     practice_entries = build_practices(src / "practices.json", entries)

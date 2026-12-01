@@ -140,7 +140,7 @@ struct RootView: View {
             Section("分类") {
                 ForEach(groupNames.filter { g in model.entries.contains { $0.level == g.key } }, id: \.key) { g in
                     side(.group(g.key), g.label, model.entries.filter { $0.level == g.key }.count) {
-                        Image(systemName: g.key == "PRACTICE" ? "checklist" : g.key == "ESSAY" ? "doc.richtext" : g.key == "COLLOC" ? "link" : "text.quote")
+                        Image(systemName: g.key == "PRACTICE" ? "checklist" : g.key == "ESSAY" ? "doc.richtext" : g.key == "TALK" ? "mic" : g.key == "COLLOC" ? "link" : "text.quote")
                     }
                 }
             }
@@ -217,7 +217,7 @@ struct RootView: View {
             // in portrait the list floats over the entry: put it away, as picking from a List did
             if portrait { columns = .detailOnly }
         } label: {
-            EntryRow(entry: e, color: e.isPractice ? Theme.brand : Theme.dot(model.stage(e)), sub: sub(e), on: on).contentShape(Rectangle())
+            EntryRow(entry: e, color: e.isPractice ? Theme.brand : Theme.dot(model.stage(e), speaking: e.level == "TALK"), sub: sub(e), on: on).contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .listRowBackground(Picked(on: on))
@@ -230,7 +230,7 @@ struct RootView: View {
             return "\(summary.done) / \(practice.questions.count) 题 · \(summary.done == 0 ? "未开始" : summary.done == practice.questions.count ? "已完成" : "进行中") · \(summary.review.count) 题需重练"
         }
         let tries = model.attempts(e).filter { !$0.text.isEmpty }
-        var xs = [e.no.map { "#\($0)" }, model.stage(e)?.label ?? "文章"].compactMap { $0 }
+        var xs = [e.no.map { "#\($0)" }, model.stage(e)?.label ?? groupLabel(e.level)].compactMap { $0 }
         if pick == .history, let v = histOrder.first(where: { $0.a == e.anchor }) {
             let hm = Date(timeIntervalSince1970: Double(v.t) / 1000).formatted(date: .omitted, time: .shortened)
             xs.insert("\(hm) \(["review": "复习", "test": "考核"][v.via] ?? "打开")", at: 0)

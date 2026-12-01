@@ -32,6 +32,10 @@
 36. [「体重增加」用 weight gain](#s-weight-gain)
 37. [说「不能忽视」，用 cannot ignore](#s-cannot-ignore)
 38. [作文里加条件：as long as + 完整的句子](#s-as-long-as)
+39. [说一件事当主语,用 -ing:Not getting sleep is…](#s-not-getting-sleep)
+40. [有关联:be linked to](#s-linked-to)
+41. [help 后面直接跟动词:help to increase](#s-help-to-increase)
+42. [从古到今:in the past and today](#s-past-and-today)
 
 ---
 
@@ -316,7 +320,7 @@
 2. I don't think **keeping** a big dog in a small flat is a good idea, as it needs a lot of space.
    我觉得在小公寓里养大狗不是个好主意,因为它需要很大的地方。
 
-相关条目:[计划是去做什么:The plan is to research…](#s-plan-is-to) · [给……压力:put pressure on someone](#s-put-pressure-on) · [现实中行得通:a realistic plan](#s-realistic-plan) · [很多人,很多个家:their houses](#s-their-houses) —— 同一篇地震作文里的另外几处,每条只练一个点。 · [说「做这件事」,直接用 -ing:exploring it](#s-exploring-it) —— 冰岛那篇里,「做某件事」同样直接用 -ing。 · [作文里加条件：as long as + 完整的句子](#s-as-long-as) —— 巧克力那篇里，consuming chocolate 开头就用对了。 · [地震来了,政府先做什么](#a-earthquake) —— 这篇文章改好后的全文。
+相关条目:[计划是去做什么:The plan is to research…](#s-plan-is-to) · [给……压力:put pressure on someone](#s-put-pressure-on) · [现实中行得通:a realistic plan](#s-realistic-plan) · [很多人,很多个家:their houses](#s-their-houses) —— 同一篇地震作文里的另外几处,每条只练一个点。 · [说「做这件事」,直接用 -ing:exploring it](#s-exploring-it) —— 冰岛那篇里,「做某件事」同样直接用 -ing。 · [说一件事当主语,用 -ing:Not getting sleep is…](#s-not-getting-sleep) —— 口语里又碰到了:Not getting adequate sleep is…。 · [作文里加条件：as long as + 完整的句子](#s-as-long-as) —— 巧克力那篇里，consuming chocolate 开头就用对了。 · [地震来了,政府先做什么](#a-earthquake) —— 这篇文章改好后的全文。
 
 **提升:也可以这样说**
 
@@ -1163,7 +1167,7 @@ that is located in 换成了 in:意思一样,更短。to look at 为什么加 to
 2. **Yogurt contains** a small amount of fat, which gives the body energy.
    酸奶含有少量脂肪，可以给身体提供能量。
 
-相关条目：[先看后面的名词，再选 too many 或 too much](#s-too-many-too-much) · [「体重增加」用 weight gain](#s-weight-gain) —— 同一篇作文里的另外两个错。 · [巧克力是好是坏](#a-chocolate) —— 这篇文章改好后的全文。
+相关条目：[先看后面的名词，再选 too many 或 too much](#s-too-many-too-much) · [「体重增加」用 weight gain](#s-weight-gain) —— 同一篇作文里的另外两个错。 · [巧克力是好是坏](#a-chocolate) —— 这篇文章改好后的全文。 · [help 后面直接跟动词:help to increase](#s-help-to-increase) —— 口语里把 help 和 helpful for 混了。
 
 **提升:别的意思**
 
@@ -1355,3 +1359,183 @@ neglect 和 ignore 有什么不同？
    总的来说，玩电子游戏没问题，只要不玩太久。
 
 相关条目：[动作当主语,用 -ing:Reinforcing old buildings is…](#s-ing-subject) —— 这句的 consuming chocolate 就用对了。 · [巧克力是好是坏](#a-chocolate) —— 这篇文章改好后的全文。
+
+---
+
+<a id="s-not-getting-sleep"></a>
+## 说一件事当主语,用 -ing:Not getting sleep is…
+
+- 日期:2026-12-01
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> Without adequate sleep, the typical eight hours, they said, is especially unhealthy for us.
+
+这是一段口语发言里的一句:介绍咖啡因的坏处时,说到睡眠不足。
+
+👍 **做得好:**
+
+- adequate sleep(充足的睡眠)用得很好,比 enough sleep 更正式。
+- 中间插一句 the typical eight hours,说明睡多久才算够,很具体。
+
+**问题:**
+
+- ❌ [结构] **Without adequate sleep … is** → **Not getting adequate sleep … is**。is 前面要说「一件事」;without 开头的那部分不能放在 is 前面。
+
+一步一步看:
+
+- 第 1 步:找到 is。is 前面那部分,就是这句话在说的「什么」。
+- 第 2 步:你想说的「什么」是「睡不够」这件事。
+- 第 3 步:without adequate sleep 只是「没有充足睡眠的时候」,不是一件事,不能放在 is 前面。
+- 第 4 步:把「睡不够」说成一个动作,开头的词加 -ing:**Not getting** adequate sleep is…。「不做某事」就在 -ing 前面加 not。
+- 这段话里还有一句一样的问题:*Addicted to caffeine may also cause…* addicted 也不能这样开头,稿子里改成了 *Drinking too much caffeine may also cause…*
+- 地震那篇作文里你学过 *Reinforcing old buildings is…*,这次是同一个规则,只是多了一个 not。
+
+**改好的句子:**
+
+1. **Not getting** adequate sleep, the typical eight hours, is especially unhealthy for us, they said.
+   他们说,睡眠不足(一般要睡八个小时)对我们特别不健康。
+
+**记住这个小规则:**
+
+- 问自己:is 前面说的是一件事吗?是一个动作的话,开头的词加 -ing。
+
+2. **Not eating** a proper breakfast, the most important meal of the day, is especially bad for students, our teacher said.
+   老师说,不好好吃早饭(一天里最重要的一餐)对学生特别不好。
+
+相关条目:[动作当主语,用 -ing:Reinforcing old buildings is…](#s-ing-subject) —— 同一个规则,地震作文里学过。 · [有关联:be linked to](#s-linked-to) · [help 后面直接跟动词:help to increase](#s-help-to-increase) · [从古到今:in the past and today](#s-past-and-today) —— 同一段发言里的另外三处。 · [咖啡因:好处和坏处](#o-caffeine) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-linked-to"></a>
+## 有关联:be linked to
+
+- 日期:2026-12-01
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> Caffeine has also been tied to attribute certain types of diseases, such as some certain types of cancer.
+
+这是一段口语发言里的一句:说到咖啡因可能和一些疾病有关。
+
+👍 **做得好:**
+
+- has also been 用对了:说的是到现在为止人们的看法。
+- 用 such as 举例子,具体又清楚。
+
+**问题:**
+
+- ❌ [搭配] **tied to attribute** → **linked to**。说「和……有关」用 be linked to,后面直接放名词。
+
+一步一步看:
+
+- 第 1 步:你想说:人们发现,咖啡因和某些疾病有关系。
+- 第 2 步:tied to attribute 是两个说法挤在了一起。tied to 本来也能说「有关」,attribute 是多出来的。
+- 第 3 步:最常用、最稳的说法是 **linked to** + 名词:has been linked to certain diseases。
+- 第 4 步:后面的 certain types of … some certain types 把 certain 和 types 说了两遍,稿子里改成 certain diseases, such as some types of cancer。
+
+**改好的句子:**
+
+1. Caffeine has also been **linked to** certain diseases, such as some types of cancer.
+   咖啡因还被认为和某些疾病有关,比如某些癌症。
+
+**记住这个小规则:**
+
+- 说「A 和 B 有关」时问自己:我说的是 A is linked to B 吗?
+
+2. Eating too much sugar has also been **linked to** some health problems, such as tooth decay.
+   吃太多糖也被认为和一些健康问题有关,比如蛀牙。
+
+相关条目:[说一件事当主语,用 -ing:Not getting sleep is…](#s-not-getting-sleep) · [help 后面直接跟动词:help to increase](#s-help-to-increase) · [从古到今:in the past and today](#s-past-and-today) —— 同一段发言里的另外三处。 · [咖啡因:好处和坏处](#o-caffeine) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-help-to-increase"></a>
+## help 后面直接跟动词:help to increase
+
+- 日期:2026-12-01
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> For instance, it can help to ease muscle pain, and can help a lot for increasing alertness.
+
+这是一段口语发言里的一句:说咖啡因的好处。
+
+👍 **做得好:**
+
+- 前半句 help to ease muscle pain 用对了。
+- For instance 用来举例子,衔接很自然。
+
+**问题:**
+
+- ⚠️ [动词] **help a lot for increasing** → **help to increase**。help 后面直接跟 to + 动词,不用 for + -ing。
+
+一步一步看:
+
+- 第 1 步:看前半句:help to ease,你说对了。
+- 第 2 步:后半句也是 help,一样用 help to + 动词:help to increase。
+- 第 3 步:help for increasing 是把作文里的 helpful for increasing 混进来了。helpful 后面才用 for + -ing:*It is helpful for increasing alertness.*
+
+**改好的句子:**
+
+1. For instance, it can help to ease muscle pain, and it can **help to increase** alertness.
+   比如,它能帮助缓解肌肉疼痛,还能帮助人保持清醒。
+
+**记住这个小规则:**
+
+- 说 help 时问自己:后面是不是直接跟 to + 动词?
+
+2. For instance, reading every day can help to build your vocabulary, and it can **help to improve** your writing.
+   比如,每天阅读能帮你积累词汇,还能帮你提高写作。
+
+相关条目:[说一种食物,用 chocolate contains](#s-chocolate-contains) —— 巧克力作文里 helpful for increasing alertness 用对了。 · [说一件事当主语,用 -ing:Not getting sleep is…](#s-not-getting-sleep) · [有关联:be linked to](#s-linked-to) · [从古到今:in the past and today](#s-past-and-today) —— 同一段发言里的另外三处。 · [咖啡因:好处和坏处](#o-caffeine) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-past-and-today"></a>
+## 从古到今:in the past and today
+
+- 日期:2026-12-01
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> Caffeine is at work all time around the world, from now and past.
+
+这是一段口语发言的最后一句:想说从过去到现在,全世界的人都在用咖啡因。
+
+👍 **做得好:**
+
+- 最后用一句话说咖啡因在全世界都很常见,当作结尾的想法很好。
+
+**问题:**
+
+- ❌ [直译] **from now and past** → **in the past and today**。「从过去到现在」不能一个字一个字地翻。
+
+一步一步看:
+
+- 第 1 步:你想说:从过去到现在,全世界的人都在用咖啡因。
+- 第 2 步:from now and past 是照着「从现在和过去」一个词一个词翻的,英文里不这么说。
+- 第 3 步:「过去和现在」英文说 **in the past and today**。
+- 第 4 步:is at work 也换掉:从过去一直用到现在,说 **has been used**。
+
+**改好的句子:**
+
+1. Caffeine **has been used** all around the world, **in the past and today**.
+   从过去到现在,全世界的人都在用咖啡因。
+
+**记住这个小规则:**
+
+- 说「过去和现在」时问自己:我是不是在一个字一个字地翻中文?
+
+2. Football **has been played** all around the world, **in the past and today**.
+   从过去到现在,全世界的人都在踢足球。
+
+相关条目:[说一件事当主语,用 -ing:Not getting sleep is…](#s-not-getting-sleep) · [有关联:be linked to](#s-linked-to) · [help 后面直接跟动词:help to increase](#s-help-to-increase) —— 同一段发言里的另外三处。 · [咖啡因:好处和坏处](#o-caffeine) —— 这段发言改好后的全文。
