@@ -63,6 +63,8 @@
   --g6-1:#cbdc8f; --g6-2:#bdd278; --g6-3:#dae6ae;
   /* 文章 (taobao's essays.md): one violet, whatever the cards are coloured by; --es-dot is the list's square */
   --es-1:#e6d5f7; --es-2:#dcc5f3; --es-3:#efe4fa; --es-dot:#8b5cf6;
+  /* 口语 (taobao's speaking.md): one teal, the same way */
+  --sk-1:#cfeee8; --sk-2:#bde6de; --sk-3:#e0f5f1; --sk-dot:#0d9488;
 
   --accent:#2b4acb; --accent-ink:#ffffff; --st-learn:#8a8f9c; --st-test:#e0812f; --st-done:#3e9b5b;
   /* card colours by stage (site.json "cardColor": "stage"): the stage dots' colours, washed into the
@@ -113,6 +115,7 @@
     --g5-1:#44531f; --g5-2:#506125; --g5-3:#39461a;
     --g6-1:#4a5c1f; --g6-2:#566b25; --g6-3:#3e4e1a;
     --es-1:#46305e; --es-2:#523870; --es-3:#3b284f; --es-dot:#b49cfb;
+  --sk-1:#1d4743; --sk-2:#22534e; --sk-3:#193c38; --sk-dot:#5eead4;
 
     --accent:#8ea2ff; --accent-ink:#10142a;
     --err:#f08a78; --warn:#e6b35c; --mk:#1b1e23; --tag:#2a2e36; --tag-ink:#cfd3db; --phrase:#ffb454;
@@ -155,6 +158,7 @@
   --g5-1:#44531f; --g5-2:#506125; --g5-3:#39461a;
   --g6-1:#4a5c1f; --g6-2:#566b25; --g6-3:#3e4e1a;
   --es-1:#46305e; --es-2:#523870; --es-3:#3b284f; --es-dot:#b49cfb;
+  --sk-1:#1d4743; --sk-2:#22534e; --sk-3:#193c38; --sk-dot:#5eead4;
 
   --accent:#8ea2ff; --accent-ink:#10142a;
   --err:#f08a78; --warn:#e6b35c; --mk:#1b1e23; --tag:#2a2e36; --tag-ink:#cfd3db; --phrase:#ffb454;
@@ -1247,10 +1251,13 @@ const LV = {
   // 文章 (essays.md, 用户 2026-10-31, taobao's): a whole piece of writing after review. No #n, no stages
   // (no 复习 / 考核, no track); its sentences are quizzed on the entry page, 选词 only.
   PRACTICE:{nm:"专项练习:集中练习薄弱点", sw:["--cl-1","--cl-2","--cl-3"]},
-  ESSAY:{nm:"文章:整篇改好后的样子", sw:["--es-1","--es-2","--es-3"]}
+  ESSAY:{nm:"文章:整篇改好后的样子", sw:["--es-1","--es-2","--es-3"]},
+  // 口语 (speaking.md, 用户 2026-12-01, taobao's): a whole talk, transcribed from his recording and
+  // reviewed; it works like a 文章 (WHOLE below). His recording is not published (用户: a child's voice)
+  TALK:{nm:"口语:整段话改好后的样子", sw:["--sk-1","--sk-2","--sk-3"]}
 };
 const LABEL = {TERM:"术语", IELTS:"IELTS", GRAMMAR:"语法", SENTENCE:"句子", COLLOC:"固定搭配", SELFTEST:"自测题", KNOWLEDGE:"Knowledge",
-  G3:"三年级", G4:"四年级", G5:"五年级", G6:"六年级", PRACTICE:"专项练习", ESSAY:"文章"};
+  G3:"三年级", G4:"四年级", G5:"五年级", G6:"六年级", PRACTICE:"专项练习", ESSAY:"文章", TALK:"口语"};
 // the grade groups, each listed in 类型 / 分类 only once it has an entry
 const GRADES = ["G3", "G4", "G5", "G6"].filter(k => DATA.some(g => g.level === k)).map(k => [k, LABEL[k]]);
 // site.json "groups" (用户 2026-10-23, so's): a notebook's own categories, each picked by an entry's
@@ -1316,16 +1323,19 @@ try { stageT = JSON.parse(store.get("vk.stage.t", "{}")) || {}; } catch(e){}
 // track; it sits in 学习中 but never runs 复习 / 考核. Since 用户 2026-11-24 the IELTS group is the
 // source, not the behaviour: an IELTS entry written like a word entry is quizzed like one.
 const READING = it => !!(it && it.reading);
-const stageOf = (it, level) => (level === "ESSAY" || level === "PRACTICE") ? "" : stages[it.anchor] || (level === "SELFTEST" ? "test" : "learn");
+// a whole piece, 文章 or 口语: no #n, no stage track, 选词-only self-test in the piece's order, 朗读全文,
+// 中英切换 and PDF (build.py WHOLE)
+const WHOLE = level => level === "ESSAY" || level === "TALK";
+const stageOf = (it, level) => (WHOLE(level) || level === "PRACTICE") ? "" : stages[it.anchor] || (level === "SELFTEST" ? "test" : "learn");
 // a card's colour: its level, cycling the level's three shades (mine), or its stage (site.json
 // "cardColor": "stage", a student's page, where the colour says how far along an entry is).
 // Whatever carries data-swl is repainted by refreshStages() when an entry moves.
-const swOf = (it, level, i) => VK.cardColor === "stage" && level !== "ESSAY" && level !== "PRACTICE" && !READING(it) ? "--sg-" + stageOf(it, level) : LV[level].sw[i % 3];
+const swOf = (it, level, i) => VK.cardColor === "stage" && !WHOLE(level) && level !== "PRACTICE" && !READING(it) ? "--sg-" + stageOf(it, level) : LV[level].sw[i % 3];
 // by stage, the desktop list's little square takes the stage dot's full colour (--swd); the wash is too pale there
 const SG_DOT = { learn: "--st-learn", review: "--accent", test: "--st-test", done: "--st-done" };
 function paintSw(el, it, level, i){
   el.style.setProperty("--sw", `var(${swOf(it, level, i)})`);
-  if (VK.cardColor === "stage") el.style.setProperty("--swd", `var(${SG_DOT[stageOf(it, level)] || "--es-dot"})`);
+  if (VK.cardColor === "stage") el.style.setProperty("--swd", `var(${SG_DOT[stageOf(it, level)] || (level === "TALK" ? "--sk-dot" : "--es-dot")})`);
 }
 function setStage(it, stage){
   stages[it.anchor] = stage;
@@ -1345,7 +1355,7 @@ const CEFR = ["A1", "A2", "B1", "B2", "C1", "C2"];
 // but no empty A1–C2 or 术语); DATA carries no empty groups
 const hasGroup = k => k === "ALL" || DATA.some(g => k === "WORD" ? CEFR.includes(g.level) : g.level === k);
 const TYPES = OWN.length ? [["ALL", "全部"], ...OWN.map(g => [g.key, g.label])] : [["ALL", "全部"], ["WORD", "单词"], ["TERM", "术语"], ["IELTS", "IELTS"], ["GRAMMAR", "语法"], ["SENTENCE", "句子"],
-  ["KNOWLEDGE", "Knowledge"], ...GRADES, ["COLLOC", "固定搭配"], ["ESSAY", "文章"], ["PRACTICE", "专项练习"], ["SELFTEST", "自测题"]].filter(t => hasGroup(t[0]));
+  ["KNOWLEDGE", "Knowledge"], ...GRADES, ["COLLOC", "固定搭配"], ["ESSAY", "文章"], ["TALK", "口语"], ["PRACTICE", "专项练习"], ["SELFTEST", "自测题"]].filter(t => hasGroup(t[0]));
 let typeF = store.get("vk.type", null), cefrF = store.get("vk.cefr", "");
 if (typeF === null) {                       // from the old single row (vk.level)
   const old = store.get("vk.level", "ALL");
@@ -2215,7 +2225,7 @@ function markQuizExamples(sheet, it, tapToggles = true){
   if (it.level === "SELFTEST") return;
   const xs = it.examples || [];
   // a 文章's paragraphs are one list in three: one caption, under the last, and no 复习 / 考核 in it
-  const essay = it.level === "ESSAY", ols = [...sheet.querySelectorAll(".body ol.ex")];
+  const essay = WHOLE(it.level), ols = [...sheet.querySelectorAll(".body ol.ex")];
   ols.forEach((ol, k) => {
     let any = false;
     ol.querySelectorAll(":scope > li").forEach(li => {
@@ -2651,7 +2661,7 @@ function notesHtml(it, fill = false, withFull = true, extra = []){
   const fullBtn = withFull ? `<button type="button" class="full ib" aria-label="${cardFull ? "退出全屏" : "全屏"}">${cardFull ? ICON_UNFULL : ICON_FULL}</button>` : "";
   if (sl.length < 2) return `<div class="nv fill v2"><div class="nv-bar"><div class="nv-tabs">` +
     (sl.length ? `<span class="nv-tab" aria-selected="true" title="${esc(sl[0][0])}">${esc(sl[0][0])}</span>` : "") + `</div>${fullBtn}</div><div class="scrollq">${sl.map(x => x[1]).join("") || it.html}</div></div>`;
-  const essay = it.level === "ESSAY";
+  const essay = WHOLE(it.level);
   return `<div class="nv fill v2${notesAll ? " all" : ""}${essay ? langCls() : ""}"><div class="nv-bar">` +
     `<div class="nv-tabs" role="tablist">${sl.map(([l], k) => `<button type="button" class="nv-tab" role="tab" aria-selected="${!k}" data-k="${k}" title="${esc(l)}">${esc(l)}</button>`).join("")}</div>` +
     (essay ? langBtn() + `<button type="button" class="nv-pdf ib" data-a="${esc(it.anchor)}" aria-label="导出 PDF" title="导出 PDF">${ICON_PDF}</button>` : "") +
@@ -2859,7 +2869,7 @@ const wireXrefsIn = (root, go) => root.querySelectorAll(".xref").forEach(a => {
 // the card's foot: how many sentences are still to be answered right before the next stage
 function progressHint(it, level, stage){
   if (READING(it)) return "读懂原文 → 积累表达；想练会写的表达可单独加入复习";
-  if (level === "ESSAY") return `共 ${quizExamples(it).length} 句 · 只选词,选对就算这句答对`;
+  if (WHOLE(level)) return `共 ${quizExamples(it).length} 句 · 只选词,选对就算这句答对`;
   const nx = nextStage(stage);
   if (!nx) return "已掌握,不再进复习和考核";
   const since = stageT[it.anchor] || 0, log = stLog[it.anchor] || [];
@@ -3003,7 +3013,7 @@ function show(it, level, i, o = {}){
   const selfTest = level === "SELFTEST";
   // a 文章 (用户 2026-10-31): no stage track; each sentence is ① 选词 only and counts as right on its own
   // (typing is practised in the sentence entries the essay links to)
-  const essay = level === "ESSAY";
+  const essay = WHOLE(level);                           // 口语 the same (用户 2026-12-01)
   // IELTS notes are for reading: no track, no self-test, nothing to flip to (用户 2026-11-14)
   const reading = READING(it);
   const wantBack = stage === "test";                    // 考核 opens on the 自测 side, the rest on the notes
@@ -4011,7 +4021,7 @@ function renderExtras(){
 
 // ── 练习: a daily imitation task and a weekly paragraph. The app picks the same ones
 // (ui/PracticeScreen.kt): pool = 会写 entries that aren't 句子 / 自测, sorted by anchor. ──
-const POOL = ALL.filter(t => t.it.mastery === "write" && t.level !== "SENTENCE" && t.level !== "SELFTEST" && t.level !== "ESSAY" && t.level !== "PRACTICE" && !READING(t.it))
+const POOL = ALL.filter(t => t.it.mastery === "write" && t.level !== "SENTENCE" && t.level !== "SELFTEST" && !WHOLE(t.level) && t.level !== "PRACTICE" && !READING(t.it))
   .sort((a, b) => a.it.anchor < b.it.anchor ? -1 : a.it.anchor > b.it.anchor ? 1 : 0);
 let skip = 0;                                             // 换一题 within this visit
 const words = t => (t.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g) || []).length;
@@ -4075,7 +4085,7 @@ const SIDE = [
     ["selftest", "考核", "var(--st-test)", () => setView("selftest")],
     ["done", "已掌握", "var(--st-done)", () => setView("done")]]],
   ...(VK.categories ? [["分类", (OWN.length ? [["ALL", "全部"], ...OWN.map(g => [g.key, g.label])] : [["ALL", "全部"], ...CEFR.map(c => [c, c]), ["TERM", "术语"], ["IELTS", "IELTS"], ["GRAMMAR", "语法"], ["SENTENCE", "句子订正"],
-    ["KNOWLEDGE", "Knowledge"], ...GRADES, ["COLLOC", "固定搭配"], ["ESSAY", "文章"], ["PRACTICE", "专项练习"], ["SELFTEST", "自测题"]].filter(([k]) => hasGroup(k)))
+    ["KNOWLEDGE", "Knowledge"], ...GRADES, ["COLLOC", "固定搭配"], ["ESSAY", "文章"], ["TALK", "口语"], ["PRACTICE", "专项练习"], ["SELFTEST", "自测题"]].filter(([k]) => hasGroup(k)))
     .map(([k, name]) => ["c:" + k, name, LV[k] ? `var(${LV[k].sw[0]})` : "", () => CEFR.includes(k) ? toFilter("WORD", k, "") : toFilter(k, "", "")])]] : []),
   ["其他", [["history", "学习历史", "", () => setView("history")], ["mistakes", "错题本", "", () => setView("mistakes")], ["more", "练习与同步", "", () => setView("more")]]],
 ];

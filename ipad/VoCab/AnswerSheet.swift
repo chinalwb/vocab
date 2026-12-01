@@ -125,7 +125,7 @@ struct AnswerSheet<Lead: View, Trail: View, After: View>: View {
             answerBox
         }
         .padding(20)
-        .ledgeCard(Theme.wash(stage))
+        .ledgeCard(Theme.wash(stage, speaking: entry.level == "TALK"))
     }
 
     /// This question's history: the stats line counts only this sentence.

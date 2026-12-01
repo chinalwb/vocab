@@ -110,7 +110,7 @@ struct EntryView: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .ledgeCard(quizzing ? Theme.ground : Theme.wash(stage), radius: 22)
+        .ledgeCard(quizzing ? Theme.ground : Theme.wash(stage, speaking: entry.level == "TALK"), radius: 22)
         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
     }
 

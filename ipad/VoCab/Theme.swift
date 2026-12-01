@@ -30,22 +30,23 @@ enum Theme {
     static let mistakeWash = Color(red: 0.9, green: 0.28, blue: 0.3).opacity(0.25)
 
     /// cardColor "stage": a card is its stage's pale wash, its dot the stage colour.
-    static func dot(_ s: Stage?) -> Color {
+    /// No stage = a whole piece: violet for a 文章, teal for a 口语 talk (as the page's --es / --sk).
+    static func dot(_ s: Stage?, speaking: Bool = false) -> Color {
         switch s {
         case .learn: return dyn(0xAFAFAF, 0x6F8590)
         case .review: return dyn(0x1CB0F6, 0x49C0F8)
         case .test: return dyn(0xFF9600, 0xFFAB33)
         case .done: return dyn(0x58CC02, 0x79D634)
-        case nil: return dyn(0x8B5CF6, 0xB49CFB) // 文章
+        case nil: return speaking ? dyn(0x0D9488, 0x5EEAD4) : dyn(0x8B5CF6, 0xB49CFB) // 口语 / 文章
         }
     }
-    static func wash(_ s: Stage?) -> Color {
+    static func wash(_ s: Stage?, speaking: Bool = false) -> Color {
         switch s {
         case .learn: return dyn(0xF1F1F1, 0x24323A)
         case .review: return dyn(0xE3F5FE, 0x1B3540)
         case .test: return dyn(0xFFEDD6, 0x3A3121)
         case .done: return dyn(0xE7F8D9, 0x22381A)
-        case nil: return dyn(0xEFE4FA, 0x3B284F)
+        case nil: return speaking ? dyn(0xE0F5F1, 0x193C38) : dyn(0xEFE4FA, 0x3B284F)
         }
     }
 

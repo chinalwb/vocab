@@ -54,7 +54,7 @@ self-test records or SM-2. Completing the set does not mark it mastered.
 
 `data.json` keeps ordinary notes in `entries` and adds an optional `practices` collection; older apps
 can still decode it. The metadata hash includes exercise-only edits. A newer bundled snapshot is
-kept when Pages still serves an older snapshot. Current app version: **0.3 (3)**.
+kept when Pages still serves an older snapshot. Current app version: **0.4 (4)**.
 
 Not yet: essay PDF, hardware-keyboard chip filtering, pre-generated neural voices.
 

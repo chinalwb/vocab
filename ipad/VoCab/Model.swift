@@ -40,7 +40,9 @@ struct Entry: Decodable, Identifiable, Hashable {
     let hash: String
 
     var id: String { anchor }
-    var isEssay: Bool { level == "ESSAY" }
+    /// A whole piece: a 文章, or a 口语 talk (用户 2026-12-01), which works the same way — no #n, no stage,
+    /// 选词 only, 朗读全文, 中英切换.
+    var isEssay: Bool { level == "ESSAY" || level == "TALK" }
     var isPractice: Bool { level == "PRACTICE" }
     let practice: SpecialPracticeSet?
 
@@ -162,7 +164,7 @@ func splitSections(_ blocks: [Block]) -> [NoteSection] {
 
 /// The groups taobao's notes use, in the order the sidebar lists them.
 let groupNames: [(key: String, label: String)] = [
-    ("SENTENCE", "句子"), ("COLLOC", "固定搭配"), ("ESSAY", "文章"), ("PRACTICE", "专项练习"), ("SELFTEST", "自测题"),
+    ("SENTENCE", "句子"), ("COLLOC", "固定搭配"), ("ESSAY", "文章"), ("TALK", "口语"), ("PRACTICE", "专项练习"), ("SELFTEST", "自测题"),
     ("GRAMMAR", "语法"), ("TERM", "术语"), ("IELTS", "IELTS"), ("KNOWLEDGE", "Knowledge"),
     ("A1", "A1"), ("A2", "A2"), ("B1", "B1"), ("B2", "B2"), ("C1", "C1"), ("C2", "C2"),
 ]
