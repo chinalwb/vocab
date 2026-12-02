@@ -3877,10 +3877,38 @@
     "via": "entry",
     "ex": "Not eating a proper breakfast, the most important meal of the day, is especially bad for students, our teacher said."
    }
+  ],
+  "s-linked-to": [
+   {
+    "t": 1796214568228,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "Caffeine has also been linked to certain diseases, such as some types of cancer."
+   },
+   {
+    "t": 1796214594968,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Eating too much sugar has also been linked to some health problems, such as tooth decay."
+   },
+   {
+    "t": 1796214616166,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "Caffeine has also been linked to certain diseases, such as some types of cancer."
+   }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-linked-to",
+   "t": 1796214597469,
+   "via": "entry"
+  },
   {
    "a": "s-not-getting-sleep",
    "t": 1796214370249,
@@ -3900,11 +3928,6 @@
    "a": "s-as-long-as",
    "t": 1796214310607,
    "via": "review"
-  },
-  {
-   "a": "s-linked-to",
-   "t": 1796213334577,
-   "via": "entry"
   },
   {
    "a": "s-cannot-ignore",
