@@ -124,6 +124,10 @@
   "s-linked-to": {
    "s": "review",
    "t": 1796214646458
+  },
+  "s-past-and-today": {
+   "s": "review",
+   "t": 1796214715987
   }
  },
  "cards": {
@@ -358,6 +362,14 @@
    "lapses": 0,
    "due": 20790,
    "t": 1796214352024
+  },
+  "s-not-getting-sleep": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20790,
+   "t": 1796214745915
   }
  },
  "newDay": 0,
@@ -3871,6 +3883,13 @@
     "peek": false,
     "via": "entry",
     "ex": "Football has been played all around the world, in the past and today."
+   },
+   {
+    "t": 1796214715986,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Caffeine has been used all around the world, in the past and today."
    }
   ],
   "s-not-getting-sleep": [
@@ -3886,6 +3905,20 @@
     "ok": true,
     "peek": false,
     "via": "entry",
+    "ex": "Not eating a proper breakfast, the most important meal of the day, is especially bad for students, our teacher said."
+   },
+   {
+    "t": 1796214730865,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Not getting adequate sleep, the typical eight hours, is especially unhealthy for us, they said."
+   },
+   {
+    "t": 1796214745914,
+    "ok": true,
+    "peek": false,
+    "via": "review",
     "ex": "Not eating a proper breakfast, the most important meal of the day, is especially bad for students, our teacher said."
    }
   ],
@@ -3923,18 +3956,18 @@
  "favs": {},
  "history": [
   {
-   "a": "s-past-and-today",
-   "t": 1796214647765,
-   "via": "entry"
-  },
-  {
    "a": "s-linked-to",
-   "t": 1796214597469,
-   "via": "entry"
+   "t": 1796214746617,
+   "via": "review"
   },
   {
    "a": "s-not-getting-sleep",
-   "t": 1796214370249,
+   "t": 1796214718488,
+   "via": "review"
+  },
+  {
+   "a": "s-past-and-today",
+   "t": 1796214647765,
    "via": "entry"
   },
   {
