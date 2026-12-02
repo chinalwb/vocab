@@ -116,6 +116,10 @@
   "s-help-to-increase": {
    "s": "review",
    "t": 1796214212707
+  },
+  "s-not-getting-sleep": {
+   "s": "review",
+   "t": 1796214507902
   }
  },
  "cards": {
@@ -3856,6 +3860,22 @@
     "peek": false,
     "via": "entry",
     "ex": "Caffeine has been used all around the world, in the past and today."
+   }
+  ],
+  "s-not-getting-sleep": [
+   {
+    "t": 1796214462893,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Not getting adequate sleep, the typical eight hours, is especially unhealthy for us, they said."
+   },
+   {
+    "t": 1796214507901,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Not eating a proper breakfast, the most important meal of the day, is especially bad for students, our teacher said."
    }
   ]
  },
