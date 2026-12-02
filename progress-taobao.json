@@ -112,6 +112,10 @@
   "s-as-long-as": {
    "s": "review",
    "t": 1795874252319
+  },
+  "s-help-to-increase": {
+   "s": "review",
+   "t": 1796214212707
   }
  },
  "cards": {
@@ -3791,6 +3795,22 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, playing video games is fine, as long as we do not play for too long."
+   }
+  ],
+  "s-help-to-increase": [
+   {
+    "t": 1796214173705,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "For instance, it can help to ease muscle pain, and it can help to increase alertness."
+   },
+   {
+    "t": 1796214208503,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "For instance, reading every day can help to build your vocabulary, and it can help to improve your writing."
    }
   ]
  },
