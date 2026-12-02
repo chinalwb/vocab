@@ -332,12 +332,12 @@
    "t": 1796043479458
   },
   "s-as-long-as": {
-   "ease": 1.96,
+   "ease": 1.42,
    "interval": 1,
-   "reps": 1,
-   "lapses": 1,
-   "due": 20788,
-   "t": 1796043527723
+   "reps": 0,
+   "lapses": 2,
+   "due": 20789,
+   "t": 1796122201917
   }
  },
  "newDay": 0,
@@ -3777,11 +3777,45 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, playing video games is fine, as long as we do not play for too long."
+   },
+   {
+    "t": 1796122186703,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, consuming chocolate is fine, as long as we do not eat too much."
+   },
+   {
+    "t": 1796122201915,
+    "ok": false,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, playing video games is fine, as long as we do not play for too long."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-not-getting-sleep",
+   "t": 1796213324637,
+   "via": "entry"
+  },
+  {
+   "a": "s-linked-to",
+   "t": 1796213324239,
+   "via": "entry"
+  },
+  {
+   "a": "s-past-and-today",
+   "t": 1796213323337,
+   "via": "entry"
+  },
+  {
+   "a": "s-help-to-increase",
+   "t": 1796213321589,
+   "via": "entry"
+  },
   {
    "a": "s-as-long-as",
    "t": 1796122167501,
