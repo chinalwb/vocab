@@ -338,10 +338,18 @@
   "s-as-long-as": {
    "ease": 1.42,
    "interval": 1,
-   "reps": 0,
+   "reps": 1,
    "lapses": 2,
-   "due": 20789,
-   "t": 1796122201917
+   "due": 20790,
+   "t": 1796214332266
+  },
+  "s-help-to-increase": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20790,
+   "t": 1796214352024
   }
  },
  "newDay": 0,
@@ -3795,6 +3803,20 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, playing video games is fine, as long as we do not play for too long."
+   },
+   {
+    "t": 1796214327256,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, consuming chocolate is fine, as long as we do not eat too much."
+   },
+   {
+    "t": 1796214331002,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, playing video games is fine, as long as we do not play for too long."
    }
   ],
   "s-help-to-increase": [
@@ -3811,20 +3833,48 @@
     "peek": false,
     "via": "entry",
     "ex": "For instance, reading every day can help to build your vocabulary, and it can help to improve your writing."
+   },
+   {
+    "t": 1796214342279,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "For instance, it can help to ease muscle pain, and it can help to increase alertness."
+   },
+   {
+    "t": 1796214352023,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "For instance, reading every day can help to build your vocabulary, and it can help to improve your writing."
+   }
+  ],
+  "s-past-and-today": [
+   {
+    "t": 1796214304954,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "Caffeine has been used all around the world, in the past and today."
    }
   ]
  },
  "favs": {},
  "history": [
   {
-   "a": "s-help-to-increase",
-   "t": 1796214102893,
+   "a": "s-past-and-today",
+   "t": 1796214359904,
    "via": "entry"
   },
   {
-   "a": "s-past-and-today",
-   "t": 1796213338557,
-   "via": "entry"
+   "a": "s-help-to-increase",
+   "t": 1796214332826,
+   "via": "review"
+  },
+  {
+   "a": "s-as-long-as",
+   "t": 1796214310607,
+   "via": "review"
   },
   {
    "a": "s-linked-to",
@@ -3835,11 +3885,6 @@
    "a": "s-not-getting-sleep",
    "t": 1796213324637,
    "via": "entry"
-  },
-  {
-   "a": "s-as-long-as",
-   "t": 1796122167501,
-   "via": "review"
   },
   {
    "a": "s-cannot-ignore",
