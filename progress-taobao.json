@@ -90,8 +90,8 @@
    "t": 1796043383588
   },
   "s-should-had-better": {
-   "s": "review",
-   "t": 1795838240517
+   "s": "test",
+   "t": 1796297046971
   },
   "s-chocolate-contains": {
    "s": "test",
@@ -309,11 +309,11 @@
   },
   "s-should-had-better": {
    "ease": 1.96,
-   "interval": 3,
-   "reps": 2,
+   "interval": 6,
+   "reps": 3,
    "lapses": 1,
-   "due": 20790,
-   "t": 1796043393864
+   "due": 20796,
+   "t": 1796297046328
   },
   "s-chocolate-contains": {
    "ease": 2.5,
@@ -348,12 +348,12 @@
    "t": 1796043479458
   },
   "s-as-long-as": {
-   "ease": 1.42,
+   "ease": 1.3,
    "interval": 1,
-   "reps": 1,
-   "lapses": 2,
-   "due": 20790,
-   "t": 1796214332266
+   "reps": 0,
+   "lapses": 3,
+   "due": 20791,
+   "t": 1796297073103
   },
   "s-help-to-increase": {
    "ease": 2.5,
@@ -3458,6 +3458,20 @@
     "peek": false,
     "via": "review",
     "ex": "Thank you for playing football with us today. You should join us more often."
+   },
+   {
+    "t": 1796297039903,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Thank you for coming to see us. You should come more often."
+   },
+   {
+    "t": 1796297046326,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Thank you for playing football with us today. You should join us more often."
    }
   ],
   "s-chocolate-contains": [
@@ -3853,6 +3867,20 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, playing video games is fine, as long as we do not play for too long."
+   },
+   {
+    "t": 1796297068062,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, consuming chocolate is fine, as long as we do not eat too much."
+   },
+   {
+    "t": 1796297073101,
+    "ok": false,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, playing video games is fine, as long as we do not play for too long."
    }
   ],
   "s-help-to-increase": [
@@ -4000,6 +4028,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-as-long-as",
+   "t": 1796297047135,
+   "via": "review"
+  },
+  {
    "a": "s-should-had-better",
    "t": 1796297030829,
    "via": "review"
@@ -4022,11 +4055,6 @@
   {
    "a": "s-help-to-increase",
    "t": 1796214332826,
-   "via": "review"
-  },
-  {
-   "a": "s-as-long-as",
-   "t": 1796214310607,
    "via": "review"
   },
   {
