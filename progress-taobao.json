@@ -381,11 +381,11 @@
   },
   "s-past-and-today": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20790,
-   "t": 1796214800263
+   "due": 20793,
+   "t": 1796297164145
   }
  },
  "newDay": 0,
@@ -3969,6 +3969,13 @@
     "peek": false,
     "via": "review",
     "ex": "Caffeine has been used all around the world, in the past and today."
+   },
+   {
+    "t": 1796297164144,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Football has been played all around the world, in the past and today."
    }
   ],
   "s-not-getting-sleep": [
