@@ -370,6 +370,22 @@
    "lapses": 0,
    "due": 20790,
    "t": 1796214745915
+  },
+  "s-linked-to": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20790,
+   "t": 1796214760085
+  },
+  "s-past-and-today": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20790,
+   "t": 1796214800263
   }
  },
  "newDay": 0,
@@ -3890,6 +3906,20 @@
     "peek": false,
     "via": "entry",
     "ex": "Caffeine has been used all around the world, in the past and today."
+   },
+   {
+    "t": 1796214781913,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Caffeine has been used all around the world, in the past and today."
+   },
+   {
+    "t": 1796214800261,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Football has been played all around the world, in the past and today."
    }
   ],
   "s-not-getting-sleep": [
@@ -3950,11 +3980,35 @@
     "peek": false,
     "via": "entry",
     "ex": "Caffeine has also been linked to certain diseases, such as some types of cancer."
+   },
+   {
+    "t": 1796214753800,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Caffeine has also been linked to certain diseases, such as some types of cancer."
+   },
+   {
+    "t": 1796214760083,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Eating too much sugar has also been linked to some health problems, such as tooth decay."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-should-had-better",
+   "t": 1796297030829,
+   "via": "review"
+  },
+  {
+   "a": "s-past-and-today",
+   "t": 1796214760749,
+   "via": "review"
+  },
   {
    "a": "s-linked-to",
    "t": 1796214746617,
@@ -3964,11 +4018,6 @@
    "a": "s-not-getting-sleep",
    "t": 1796214718488,
    "via": "review"
-  },
-  {
-   "a": "s-past-and-today",
-   "t": 1796214647765,
-   "via": "entry"
   },
   {
    "a": "s-help-to-increase",
@@ -3998,11 +4047,6 @@
   {
    "a": "s-chocolate-contains",
    "t": 1796043394515,
-   "via": "review"
-  },
-  {
-   "a": "s-should-had-better",
-   "t": 1796043383750,
    "via": "review"
   },
   {
