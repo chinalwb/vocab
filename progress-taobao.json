@@ -358,10 +358,10 @@
   "s-help-to-increase": {
    "ease": 1.96,
    "interval": 1,
-   "reps": 0,
+   "reps": 1,
    "lapses": 1,
-   "due": 20791,
-   "t": 1796297127300
+   "due": 20792,
+   "t": 1796363723778
   },
   "s-not-getting-sleep": {
    "ease": 2.5,
@@ -3922,6 +3922,20 @@
    {
     "t": 1796297127299,
     "ok": false,
+    "peek": false,
+    "via": "review",
+    "ex": "For instance, reading every day can help to build your vocabulary, and it can help to improve your writing."
+   },
+   {
+    "t": 1796363711182,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "For instance, it can help to ease muscle pain, and it can help to increase alertness."
+   },
+   {
+    "t": 1796363723775,
+    "ok": true,
     "peek": false,
     "via": "review",
     "ex": "For instance, reading every day can help to build your vocabulary, and it can help to improve your writing."
