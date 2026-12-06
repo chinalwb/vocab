@@ -4168,6 +4168,11 @@
  "favs": {},
  "history": [
   {
+   "a": "a-city-stress",
+   "t": 1796536291809,
+   "via": "entry"
+  },
+  {
    "a": "a-iceland",
    "t": 1796536287792,
    "via": "entry"
@@ -4180,11 +4185,6 @@
   {
    "a": "a-earthquake",
    "t": 1796536282849,
-   "via": "entry"
-  },
-  {
-   "a": "a-city-stress",
-   "t": 1796536270092,
    "via": "entry"
   },
   {
