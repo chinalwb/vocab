@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>taobao 城市减压思辨批改</title>
+<style>
+/* Theme: Calm Botanical / City Stress Relief — serene eucalyptus teal & mist paper */
+:root {
+  --paper: #f3f6f4;
+  --sheet: #ffffff;
+  --ink: #1e2d27;
+  --muted: #5b6e66;
+  --line: #d9e4de;
+  --accent: #276e63;
+  --accent-soft: #e3f1ee;
+  --warn: #b85437;
+  --warn-soft: #faeae4;
+  --ok: #256b45;
+  --ok-soft: #e6f3ec;
+  --mark: #fef0b5;
+  --note-bg: #edf4f1;
+  --good-bg: #eaf4ee;
+  --f-body: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --f-head: "Avenir Next", "Nunito", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141c19;
+    --sheet: #1c2622;
+    --ink: #e7f0ec;
+    --muted: #9db2a8;
+    --line: #2e3f38;
+    --accent: #68b8aa;
+    --accent-soft: #1d3530;
+    --warn: #e88b6e;
+    --warn-soft: #3a231c;
+    --ok: #7fd1a2;
+    --ok-soft: #1b3125;
+    --mark: #5b4d18;
+    --note-bg: #202d28;
+    --good-bg: #1a2c23;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #141c19;
+  --sheet: #1c2622;
+  --ink: #e7f0ec;
+  --muted: #9db2a8;
+  --line: #2e3f38;
+  --accent: #68b8aa;
+  --accent-soft: #1d3530;
+  --warn: #e88b6e;
+  --warn-soft: #3a231c;
+  --ok: #7fd1a2;
+  --ok-soft: #1b3125;
+  --mark: #5b4d18;
+  --note-bg: #202d28;
+  --good-bg: #1a2c23;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 15px;
+  line-height: 1.75;
+}
+.wrap {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding-block: 32px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+header {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+h1 {
+  font-family: var(--f-head);
+  font-size: clamp(1.38rem, 3.4vw, 1.85rem);
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.35;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 10px;
+  font-size: .86rem;
+  color: var(--muted);
+}
+.meta span {
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.task {
+  margin: 12px 0 0;
+  font-size: .92rem;
+  color: var(--muted);
+}
+.task em {
+  font-style: normal;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+button {
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--sheet);
+  border: 1.5px solid var(--accent);
+  border-radius: 8px;
+  padding: 7px 14px;
+  cursor: pointer;
+  transition: background .18s, color .18s;
+}
+button:hover {
+  background: var(--accent);
+  color: var(--sheet);
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+h2 {
+  font-family: var(--f-head);
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin: 0;
+  padding-left: 12px;
+  border-left: 4px solid var(--accent);
+  line-height: 1.4;
+}
+.hint {
+  margin: -6px 0 0;
+  font-size: .85rem;
+  color: var(--muted);
+}
+.hint .hl {
+  background: var(--mark);
+  padding: 0 4px;
+  border-radius: 3px;
+  color: var(--ink);
+}
+
+.good {
+  background: var(--good-bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 18px 14px 10px;
+}
+.good ul {
+  margin: 0;
+  padding-left: 1.6em;
+}
+.good li + li {
+  margin-top: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--sheet);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+th, td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  vertical-align: top;
+}
+th {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+tr:last-child td { border-bottom: none; }
+th:last-child, td:last-child { border-right: none; }
+
+/* Circled numbers */
+.n {
+  display: inline-grid;
+  place-items: center;
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--sheet);
+  font-size: .78em;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: .08em;
+  margin-left: 4px;
+  flex: none;
+}
+.hl {
+  background: var(--mark);
+  border-radius: 3px;
+  padding: 0 3px;
+  color: var(--ink);
+}
+
+/* One row per sentence */
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 14px;
+  align-items: start;
+}
+.orig {
+  background: var(--sheet);
+  border: 1.5px dashed var(--line);
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-size: 1rem;
+  line-height: 1.9;
+  transition: border-color .2s;
+}
+.orig:hover {
+  border-color: var(--accent);
+}
+.orig .lbl {
+  font-size: .76rem;
+  color: var(--muted);
+  letter-spacing: .04em;
+  display: block;
+  line-height: 1.5;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.exp {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 18px;
+  scroll-margin-top: 16px;
+  transition: box-shadow .3s, border-color .3s;
+}
+.exp.flash {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.exp h3 {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+.exp h3 .n {
+  margin-left: 0;
+  font-size: .8rem;
+}
+.sub {
+  margin: 0 0 7px;
+}
+.fix {
+  color: var(--ok);
+  font-weight: 700;
+  margin: 10px 0 0;
+  background: var(--ok-soft);
+  padding: 8px 12px;
+  border-radius: 7px;
+}
+.fix .tag-l {
+  color: var(--accent);
+}
+.memo {
+  margin: 9px 0 0;
+  padding: 7px 12px;
+  background: var(--note-bg);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 7px 7px 0;
+  font-size: .9rem;
+}
+.badge-old {
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 700;
+  color: var(--warn);
+  background: var(--warn-soft);
+  padding: 1px 7px;
+  border-radius: 999px;
+  margin-left: 4px;
+  vertical-align: .08em;
+}
+a.jump {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+a.jump:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.recap {
+  background: var(--sheet);
+  border: 1.5px solid var(--accent);
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+.recap h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  color: var(--accent);
+}
+.recap ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.recap li {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.recap li .n { margin-left: 0; }
+
+.essay {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+.essay h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  color: var(--accent);
+}
+.essay p { margin: 0; }
+.essay p + p { margin-top: 10px; }
+.both {
+  background: var(--note-bg);
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+.both ol {
+  margin: 6px 0 0;
+  padding-left: 1.3em;
+}
+.both li + li { margin-top: 4px; }
+
+.ex {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+.ex h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: var(--ink);
+}
+.ex p { margin: 3px 0; }
+.status {
+  display: block;
+  margin-top: 8px;
+  font-size: .84rem;
+  color: var(--muted);
+}
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 74px;
+  margin-top: 4px;
+  resize: vertical;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 9px 11px;
+}
+textarea:focus {
+  outline: 2px solid var(--accent);
+  border-color: var(--accent);
+}
+
+.key {
+  border: 1.5px dashed var(--accent);
+  border-radius: 10px;
+  padding: 14px 18px;
+  background: var(--sheet);
+}
+summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--accent);
+}
+.key p { margin: 8px 0; }
+.key b.k { color: var(--accent); }
+
+footer {
+  text-align: center;
+  font-size: .8rem;
+  color: var(--muted);
+  padding-top: 8px;
+}
+
+@media (max-width: 760px) {
+  .row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  header { padding: 16px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .exp, button, .orig { transition: none; }
+}
+@media print {
+  .toolbar { display: none; }
+  body { background: #fff; color: #1a1a1a; font-size: 13.5px; }
+  :root {
+    --paper: #fff; --sheet: #fff; --ink: #1a1a1a; --muted: #555;
+    --line: #ccc; --mark: #fef0b5; --note-bg: #f4f7f6; --good-bg: #eef5f1;
+    --ok: #1f5c3a; --ok-soft: #eef5f1; --accent: #1f5c52; --accent-soft: #eaf3f1;
+    --warn: #a34329; --warn-soft: #f9ece8;
+  }
+  .wrap { max-width: none; padding: 0; gap: 18px; }
+  .row, .ex, .essay, .recap { break-inside: avoid; }
+  .model { break-before: page; }
+  .key { break-before: page; }
+  details.key:not([open]) { display: none; }
+  textarea { min-height: 58px; background: #fff; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>思辨写作（Critical Thinking 6B）批改</h1>
+    <div class="meta">
+      <span>学生：taobao</span>
+      <span>级别：FCE（B2）日常练习</span>
+      <span>任务：Unit 6B · Applying Ideas</span>
+      <span>主题：城市减压与科技放松</span>
+    </div>
+    <p class="task">题目大意：<em>回答两个问题并和同伴讨论——① 如果住在市中心，减压最好的办法是什么？② 哪些科技（例如手机应用）能帮助减压？</em></p>
+    <p class="task">本报告根据题目照片与手写稿批改。这是课本里的思辨写作练习，重点看内容是否扣题、句子是否准确自然，不套用正式 FCE 考试的字数要求和打分。</p>
+  </header>
+
+  <div class="toolbar">
+    <button type="button" id="print">打印 / 保存为 PDF</button>
+    <button type="button" id="answers">展开参考答案</button>
+  </div>
+
+  <section>
+    <h2>1. 做得好的地方</h2>
+    <div class="good">
+      <ul>
+        <li><b>两道题都认真回答了，而且想到了「城市空间小」</b>：不仅写了运动减压，还专门想到 <i>If the area is not spacious enough for any of these things</i>，非常贴合「住在市中心」的场景。</li>
+        <li><b>画面感和表达力很强</b>：<i>relax his body and ease his mind</i>（放松身体、舒缓心情）、<i>Steaming hot water can wash ... away</i>、<i>Relaxing piano music can take your mind to beautiful dreams</i>，读起来很有画面，不是干巴巴地列清单。</li>
+        <li><b>把之前学过的语法用对了</b>：第一句写对了 <i>stay healthy</i>（<code>stay + 形容词</code>），第九句写对了 <i>makes you feel energetic</i>（<code>make + 人 + 动词原形</code>），第六句的被动语态 <i>can be used to help reduce stress</i> 也很稳。</li>
+        <li><b>段落连接和结尾有思考</b>：用了 <i>For instance</i>、<i>Overall</i>、<i>In addition</i>、<i>All in all</i> 来串起文章；最后提出「不要和日常生活较劲，学会接受和享受它」，立意很棒。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. 有没有完成题目？（内容与结构）</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">题目要你做什么</th>
+          <th scope="col">这篇的表现与下一步</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>问题 1：住在市中心，最好的减压方法是什么？</td>
+          <td>✅ 回答得很充分：先写户外运动（绕街区跑、打篮球、做瑜伽），又考虑到空间不够时可以在家冲热水澡、给朋友打电话。<br>💡 小建议：第一段开头可以直接点一下 <i>living in the middle of a city</i>，让读者一眼看出你在回答「城市生活」。</td>
+        </tr>
+        <tr>
+          <td>问题 2：哪些科技（比如 apps）能帮助减压？</td>
+          <td>✅ 写到了两类科技：社交媒体（获得他人的鼓励和安慰）和音乐软件（钢琴曲放松、背景音乐提神），而且说明了「怎么帮到人」。</td>
+        </tr>
+        <tr>
+          <td>整体结构与结尾（Organisation）</td>
+          <td>✅ 分成三段很清楚（日常减压 → 科技减压 → 总结）。<br>💡 小建议：最后一段只总结了 <i>using technology</i>，如果顺带把第一段的运动和日常方法也包进去，收尾会更完整。</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="memo">整体来看，taobao 的想法和词汇量已经很有 B2 的感觉了！这次最值得集中攻克的，是把<strong>句子边界（逗号别粘两句话）</strong>和<strong>几个固定搭配细节（worth 前加 be、let 后用原形、either/any）</strong>打磨稳。</p>
+  </section>
+
+  <section>
+    <h2>3. 逐句批改（左：原句；右：讲解）</h2>
+    <p class="hint"><span class="hl">黄色</span>标出要讨论的地方，不全部是错的。❌ = 需要改正；⚠️ = 能看懂，换个说法更自然；✅ = 已经写对了。点左边的原句可定位右边讲解。</p>
+
+    <div class="row">
+      <a class="orig jump" href="#e1" data-n="1">
+        <span class="lbl">学生原句 1</span>
+        <span class="hl">Doing exercises are</span> not only great for reducing stress, <span class="hl">but also can</span> help people to stay healthy.<span class="n">1</span>
+      </a>
+      <div class="exp" id="e1">
+        <h3><span class="n">1</span>❌ 一件事当主语，动词用 is <span class="badge-old">已学再巩固</span></h3>
+        <p class="sub"><b>✅ 做得好</b>：你记得把动词 <i>do</i> 改成 <i>Doing</i> 放开头，而且 <i>great for reducing stress</i> 和 <i>stay healthy</i> 都写对了！<i>help people to stay healthy</i> 在语法上也是对的。</p>
+        <p class="sub"><b>❌ Doing exercises are → Doing exercise is</b>：说「锻炼身体」这件事时，<i>exercise</i> 通常不加 <i>s</i>（加了 <i>s</i> 多指一道道练习题或体操动作）。更重要的是，<strong>「做运动」是一件事</strong>，一件事当主语，后面的动词要用单数 <b>is</b>，不用 <i>are</i>。</p>
+        <p class="sub"><b>⚠️ but also can → but it can also</b>：<code>not only ... but also ...</code> 两边尽量对称。前面是 <i>is not only great for ...</i>，后面补上 <i>it</i> 并写成 <i>but it can also help people stay healthy</i>，读起来更顺。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>Doing exercise is not only great for reducing stress, but it can also help people stay healthy.</p>
+        <p class="memo">问自己：开头是一件事吗？一件事当主语，后面用 <b>is</b>，不用 are。</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e2" data-n="2">
+        <span class="lbl">学生原句 2</span>
+        For instance, if someone is overstressed, running around the block, <span class="hl">play</span> basketball with friends, <span class="hl">do</span> yoga, <span class="hl">either of these ways</span> can relax his body and ease his mind.<span class="n">2</span>
+      </a>
+      <div class="exp" id="e2">
+        <h3><span class="n">2</span>❌ 并列动作样子要统一；三个以上用 any，不用 either <span class="badge-old">并列结构再巩固</span></h3>
+        <p class="sub"><b>✅ 做得好</b>：<i>overstressed</i>、<i>running around the block</i>、<i>relax his body and ease his mind</i> 都很地道！你草稿里划掉重复的句子、自己尝试修改，这个检查习惯也很好。</p>
+        <p class="sub"><b>❌ 并列结构</b>：你列了三件事——<i>running</i>、<i>play</i>、<i>do</i>。第一件用了 <b>-ing</b>，后面两件也要用同一个样子，而且最后一件前面加 <i>or</i>：<b>running around the block, playing basketball with friends, or doing yoga</b>。</p>
+        <p class="sub"><b>❌ either → any</b>：<b>either</b> 只能用在<strong>两件事</strong>里选一个（二选一）。这里有三件事，三件或更多要用 <b>any</b>（任意一个）或 <b>all</b>（全部）。</p>
+        <p class="sub"><b>⚠️ 句子太长挤在一起</b>：列完三件事又冒出一个新主语 <i>either of these ways</i>，句子容易打结。拆成两句最清楚：前一句说「可以试试这三件事」，后一句说「其中任何一种都能放松身心」。另外前面是 <i>someone</i>，后面用 <i>their body and mind</i> 比 <i>his</i> 更通用。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>For instance, if someone is overstressed, they can try running around the block, playing basketball with friends, or doing yoga. Any of these ways can relax their body and ease their mind.</p>
+        <p class="memo">问自己：我列了几件事？每件事样子一样吗？两件才用 either，三件以上用 <b>any</b>。</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e3" data-n="3">
+        <span class="lbl">学生原句 3</span>
+        If the area is not spacious enough for any of these things, <span class="hl">take a shower, call a friend,</span> are useful ways <span class="hl">that definitely worth a try</span>.<span class="n">3</span>
+      </a>
+      <div class="exp" id="e3">
+        <h3><span class="n">3</span>❌ 动作当主语用 -ing；worth 前面缺 are</h3>
+        <p class="sub"><b>✅ 做得好</b>：<i>If the area is not spacious enough for any of these things</i> 写得非常准确！<i>spacious enough</i> 的词序完全正确，还紧扣城市空间小的特点。</p>
+        <p class="sub"><b>❌ take a shower, call a friend, are → taking a shower and calling a friend are</b>：把两个动作放进主语位置，都要改成 <b>-ing</b>，中间用 <b>and</b> 连起来，并且和 <i>are</i> 之间不要加逗号。</p>
+        <p class="sub"><b>❌ that definitely worth a try → that are definitely worth a try</b>：<b>worth</b> 不是动词，不能自己撑起半句话，它前面必须有 <b>be 动词</b>（单数用 <i>is worth</i>，复数 <i>ways</i> 用 <b>are worth</b>）。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try.</p>
+        <p class="memo">问自己：写 worth 的时候，前面有没有加上 <b>is / are</b>？</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e4" data-n="4">
+        <span class="lbl">学生原句 4</span>
+        Steaming hot water can wash all the <span class="hl">exhaust</span> and <span class="hl">bad-temper</span> away.<span class="n">4</span>
+      </a>
+      <div class="exp" id="e4">
+        <h3><span class="n">4</span>❌ exhaust 词义用错；⚠️ 坏心情用 bad mood</h3>
+        <p class="sub"><b>✅ 做得好</b>：<i>Steaming hot water can wash ... away</i> 画面感一流！</p>
+        <p class="sub"><b>❌ exhaust → exhaustion</b>：<i>exhaust</i> 当名词时意思是「汽车尾气」；你想说「疲惫、劳累」，名词要写成 <b>exhaustion</b>（也可以用 B2 常见的 <i>tiredness</i>）。</p>
+        <p class="sub"><b>⚠️ bad-temper → bad mood</b>：<i>bad temper</i> 中间不用连字符（带连字符的 <i>bad-tempered</i> 是形容词，形容爱发脾气的人）。这里想说洗掉「坏心情」，用 <b>bad mood</b> 更贴切。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>Steaming hot water can wash all the exhaustion and bad mood away.</p>
+        <p class="memo">记住这对词：exhaust = 尾气 / 使人精疲力尽；<b>exhaustion</b> = 疲惫。</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e5" data-n="5">
+        <span class="lbl">学生原句 5</span>
+        Overall, if you are very stressed, don't <span class="hl">let that makes</span> you unhappy<span class="hl">, get</span> yourself together!<span class="n">5</span>
+      </a>
+      <div class="exp" id="e5">
+        <h3><span class="n">5</span>❌ let 后面用动词原形；两句话不能只用逗号连</h3>
+        <p class="sub"><b>✅ 做得好</b>：用 <i>Overall</i> 收束第一段，还用到了很地道的 <i>get yourself together</i>（振作起来）。</p>
+        <p class="sub"><b>❌ let that makes → let that make</b>：<code>let + 某人/某事 + 动词原形</code>，不管前面是不是 <i>that</i>，后面的动词都不加 <i>s</i>！就像你第 9 句写对的 <i>makes you feel</i> 一样，<b>let</b> 和 <b>make</b> 后面都直接用动词原形。</p>
+        <p class="sub"><b>❌ 逗号粘了两句话</b>：<i>don't let that make you unhappy</i> 和 <i>get yourself together!</i> 都是完整的祈使句，中间不能只放一个逗号。改成句号分成两句，力量感反而更强！</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>Overall, if you are very stressed, don't let that make you unhappy. Get yourself together!</p>
+        <p class="memo">问自己：let 或 make 后面的动作，有没有不小心多加了 -s？</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e6" data-n="6">
+        <span class="lbl">学生原句 6</span>
+        Different kinds of social media can be used to help reduce stress<span class="hl">, comfort and cosy remarks</span> from other people can give you encouragement and confidence.<span class="n">6</span>
+      </a>
+      <div class="exp" id="e6">
+        <h3><span class="n">6</span>❌ 两句话不能只用逗号连；⚠️ 词性和搭配调整</h3>
+        <p class="sub"><b>✅ 做得好</b>：<i>can be used to help reduce stress</i> 准确回应第 2 题；<i>give you encouragement and confidence</i> 搭配很棒。</p>
+        <p class="sub"><b>❌ 逗号粘了两句话</b>：前半句到 <i>reduce stress</i> 已经是一句完整的话，后面又开始了一个新主语。在 <i>stress</i> 后面直接打句号，分成两句。</p>
+        <p class="sub"><b>⚠️ comfort and cosy remarks → Comforting and warm comments</b>：修饰后面的名词，要用形容词 <b>comforting</b>（安慰人的），不能用名词 <i>comfort</i>。另外 <i>cosy</i> 多形容房间、被窝很暖和舒适，形容网上别人的留言，用 <b>warm / kind comments</b>（或 <i>messages</i>）更自然。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>Different kinds of social media can be used to help reduce stress. Comforting and warm comments from other people can give you encouragement and confidence.</p>
+        <p class="memo">问自己：前面已经是一句完整的话了吗？如果是，打句号或者加连词，不要只用逗号。</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e7" data-n="7">
+        <span class="lbl">学生原句 7</span>
+        In addition, music apps can help too.<span class="n">7</span>
+      </a>
+      <div class="exp" id="e7">
+        <h3><span class="n">7</span>✅ 这句完全正确！</h3>
+        <p class="sub"><b>In addition</b> 用来引出第二个科技例子（<i>music apps</i>），非常清楚自然，直接照应题目里的 <i>for example, apps</i>。不需要为了改而改。</p>
+        <p class="sub"><b>可选小提醒</b>：前面已经有了 <i>In addition</i>，句尾的 <i>too</i> 省掉会更简洁（<i>In addition, music apps can help.</i>），留着也不算错。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>In addition, music apps can help too.</p>
+        <p class="memo">简洁清楚的过渡句，继续保持！</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e8" data-n="8">
+        <span class="lbl">学生原句 8</span>
+        Relaxing piano music can take your mind to beautiful <span class="hl">dreames</span>.<span class="n">8</span>
+      </a>
+      <div class="exp" id="e8">
+        <h3><span class="n">8</span>❌ 拼写小笔误：dreames → dreams</h3>
+        <p class="sub"><b>✅ 做得好</b>：<i>Relaxing piano music can take your mind to ...</i> 写得很有画面感和诗意。</p>
+        <p class="sub"><b>❌ dreames → dreams</b>：<i>dream</i> 变复数直接加 <b>s</b>，不加 <i>es</i>。手写到纸边时很容易多写一笔，写完回头扫一眼拼写就能抓到。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>Relaxing piano music can take your mind to beautiful dreams.</p>
+        <p class="memo">小笔误别担心，交稿前快速查一遍复数拼写就好。</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e9" data-n="9">
+        <span class="lbl">学生原句 9</span>
+        <span class="hl">BGM</span> makes you feel energetic and ready to face <span class="hl">difficulty</span>.<span class="n">9</span>
+      </a>
+      <div class="exp" id="e9">
+        <h3><span class="n">9</span>✅ 句型很棒；⚠️ 写成全称和复数更自然</h3>
+        <p class="sub"><b>✅ 做得好</b>：<i>makes you feel energetic and ready to face ...</i> 非常流畅！而且 <i>makes you feel</i> 里的 <b>feel</b> 用了动词原形，说明你其实会这个规律。</p>
+        <p class="sub"><b>⚠️ BGM → Background music</b>：<i>BGM</i> 是聊天时的简称，写短文时建议拼全称 <b>Background music</b>（如果想强调让人充满活力，也可以写成 <i>Upbeat music</i>，轻快的音乐）。</p>
+        <p class="sub"><b>⚠️ difficulty → difficulties</b>：面对生活里的各种困难时，用复数 <b>difficulties</b> 更自然。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>Background music makes you feel energetic and ready to face difficulties.</p>
+        <p class="memo">写作里尽量少用聊天缩写（如 BGM），拼出完整单词更正式。</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e10" data-n="10">
+        <span class="lbl">学生原句 10</span>
+        All in all, there are different ways to relax while using technology.<span class="n">10</span>
+      </a>
+      <div class="exp" id="e10">
+        <h3><span class="n">10</span>✅ 语法完全正确！</h3>
+        <p class="sub"><b>All in all</b> 总结全文，<b>while using technology</b> 用得简洁又地道，没有语法问题。</p>
+        <p class="sub"><b>内容上可以更完整</b>：文章一共回答了两道题（日常减压 + 科技减压），如果想把两段一起收尾，可以在提高版里写成「无论在日常生活中还是借助科技，都有很多减压办法」。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>All in all, there are different ways to relax while using technology.</p>
+        <p class="memo">保留已经写对的句子；写全文总结时，顺手看看有没有把两道题都包进去。</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a class="orig jump" href="#e11" data-n="11">
+        <span class="lbl">学生原句 11</span>
+        <span class="hl">But, the most important of all,</span> don't struggle against daily life<span class="hl">, accept it, and enjoy it.</span><span class="n">11</span>
+      </a>
+      <div class="exp" id="e11">
+        <h3><span class="n">11</span>⚠️ 去掉 the；把「不要……」和「要……」分开</h3>
+        <p class="sub"><b>✅ 做得好</b>：这句话的观点特别成熟！用三个动作收尾很有节奏感。</p>
+        <p class="sub"><b>⚠️ But, the most important of all, → But most important of all,</b>：<i>most important of all</i> 是固定说法，前面不加 <i>the</i>；而且 <i>But</i> 后面通常不加逗号（也可以直接用 <i>Most importantly,</i>）。</p>
+        <p class="sub"><b>⚠️ 逗号容易让人误解意思</b>：写成 <i>don't struggle ..., accept it, and enjoy it</i> 时，前面的 <b>don't</b> 看起来像管着后面三个动作，好像在说「不要接受它、不要享受它」！在 <i>daily life</i> 后面用破折号 <b>—</b> 或句号隔开，意思就一清二楚了。</p>
+        <p class="fix"><span class="tag-l">参考写法：</span>But most important of all, don't struggle against daily life — accept it and enjoy it.</p>
+        <p class="memo">问自己：前面的 don't 是不是不小心把后面「要做的事」也一起否定了？</p>
+      </div>
+    </div>
+
+    <div class="recap">
+      <h3>复习速记：这次先抓住四件事</h3>
+      <ol>
+        <li><span class="n">1</span><b>worth 前面加 be 动词</b>：说「值得一试」，写 <b>is / are worth a try</b>，不能漏掉 is / are。</li>
+        <li><span class="n">2</span><b>let 后面用动词原形</b>：和 make 一样，<b>don't let that make you unhappy</b>，不加 -s。</li>
+        <li><span class="n">3</span><b>两件用 either，三件以上用 any</b>：跑步、打球、瑜伽是三件事，写 <b>any of these ways</b>。</li>
+        <li><span class="n">4</span><b>两句完整的话别只用逗号粘</b>：说完一句就打句号，或者用连词 / 破折号分开。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="model">
+    <h2>4. 两篇参考文章</h2>
+    <p class="hint">第一篇完全保留 taobao 原来的想法、画面和顺序，只把语言改准确；第二篇在 B2 水平上稍微优化开头和结尾，让两道题衔接得更紧密。</p>
+
+    <div class="essay">
+      <h3>参考文章（一）：保留原意，主要改语言</h3>
+      <p>Doing exercise is not only great for reducing stress, but it can also help people stay healthy. For instance, if someone is overstressed, they can try running around the block, playing basketball with friends, or doing yoga. Any of these ways can relax their body and ease their mind. If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try. Steaming hot water can wash all the exhaustion and bad mood away. Overall, if you are very stressed, don't let that make you unhappy. Get yourself together!</p>
+      <p>Different kinds of social media can be used to help reduce stress. Comforting and warm comments from other people can give you encouragement and confidence. In addition, music apps can help too. Relaxing piano music can take your mind to beautiful dreams. Background music makes you feel energetic and ready to face difficulties.</p>
+      <p>All in all, there are different ways to relax while using technology. But most important of all, don't struggle against daily life — accept it and enjoy it.</p>
+    </div>
+
+    <div class="essay">
+      <h3>参考文章（二）：B2 提高版，更紧扣「城市生活」与「两道题总结」</h3>
+      <p>Living in the middle of a busy city can be stressful, but doing exercise is not only great for reducing stress, it can also help people stay healthy. For instance, if someone feels overstressed, they can try running around the block, playing basketball with friends, or doing yoga. Any of these activities can relax their body and ease their mind. Even if their home or neighbourhood is not spacious enough for sports, taking a hot shower and calling a friend are simple ways that are definitely worth a try. Steaming hot water can wash all the exhaustion and bad mood away.</p>
+      <p>Technology can also play a helpful role in reducing stress. Social media allows people to share their feelings, and comforting, warm comments from others can give them encouragement and confidence. In addition, music apps are very useful. Relaxing piano music can help you calm down before sleep, while upbeat background music makes you feel energetic and ready to face difficulties. Some people also use breathing or meditation apps to clear their minds for a few minutes each day.</p>
+      <p>All in all, there are many ways to relax, both in daily life and through technology. Most importantly, if you feel very stressed, don't let it make you unhappy and don't struggle against daily life — accept it and enjoy it!</p>
+    </div>
+
+    <div class="both">
+      <b>第二篇多做了什么？</b>
+      <ol>
+        <li>第一句点明 <i>Living in the middle of a busy city</i>，让读者立刻看到你在回答第一题。</li>
+        <li>第二段补了一个简短的过渡句（<i>Technology can also play a helpful role...</i>）和一个常见减压软件例子（<i>breathing or meditation apps</i>），内容更丰满。</li>
+        <li>结尾同时总结了日常方法与科技方法（<i>both in daily life and through technology</i>），并把原本在第一段结尾的鼓励话语放进大总结，整篇结构更完整。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. 换个场景再练一次</h2>
+    <p class="hint">每题只练一个点，先自己写再展开答案。输入框只保存在当前页面，刷新后清空。</p>
+
+    <div class="ex">
+      <h3>练习 1：一件事当主语（对应 ①）</h3>
+      <p>改错（找出两处问题：exercise 和动词）：</p>
+      <p>Doing exercises in the morning are a great way to wake up your brain.</p>
+      <label for="q1" class="status">你的答案</label>
+      <textarea id="q1" spellcheck="false"></textarea>
+    </div>
+
+    <div class="ex">
+      <h3>练习 2：三件事用 any，并列样子要统一（对应 ②）</h3>
+      <p>改写下面这句，让三个动作样子一致，并把 either 改对：</p>
+      <p>Reading a book, draw a picture, or listen to music — either of these hobbies can help you relax.</p>
+      <label for="q2" class="status">你的答案</label>
+      <textarea id="q2" spellcheck="false"></textarea>
+    </div>
+
+    <div class="ex">
+      <h3>练习 3：worth 前面加 be 动词（对应 ③）</h3>
+      <p>把中文翻译成英文（用 <i>worth a try</i>）：</p>
+      <p>去公园散步和写日记都是值得一试的好办法。（Walking in the park and keeping a diary ...）</p>
+      <label for="q3" class="status">你的答案</label>
+      <textarea id="q3" spellcheck="false"></textarea>
+    </div>
+
+    <div class="ex">
+      <h3>练习 4：let 后面用动词原形（对应 ⑤）</h3>
+      <p>用括号里的词填空，并修正多余的逗号：</p>
+      <p>If you make a mistake in a game, don't let that _______ (stop) you from trying again, keep going!</p>
+      <label for="q4" class="status">你的答案</label>
+      <textarea id="q4" spellcheck="false"></textarea>
+    </div>
+
+    <div class="ex">
+      <h3>练习 5：别用逗号粘两句话（对应 ⑥）</h3>
+      <p>把下面粘在一起的两句话分开，并把 <i>comfort</i> 改成形容词：</p>
+      <p>Talking to a pet can make you feel better, comfort words from your family also help a lot.</p>
+      <label for="q5" class="status">你的答案</label>
+      <textarea id="q5" spellcheck="false"></textarea>
+    </div>
+
+    <div class="ex">
+      <h3>练习 6：把「不要……」和「要……」清楚分开（对应 ⑪）</h3>
+      <p>改写下面这句，去掉多余的 <i>the</i>，并让意思不会产生误解：</p>
+      <p>But, the most important of all, don't worry too much about one bad test, learn from it, and move on.</p>
+      <label for="q6" class="status">你的答案</label>
+      <textarea id="q6" spellcheck="false"></textarea>
+    </div>
+  </section>
+
+  <details class="key" id="key">
+    <summary>参考答案（先完成练习，再展开；打印前可决定是否展开）</summary>
+    <p><b class="k">练习 1：</b><b>Doing exercise</b> in the morning <b>is</b> a great way to wake up your brain.</p>
+    <p><b class="k">练习 2：</b>Reading a book, <b>drawing</b> a picture, or <b>listening</b> to music — <b>any</b> of these hobbies can help you relax.</p>
+    <p><b class="k">练习 3：</b>Walking in the park and keeping a diary are good ways that <b>are worth a try</b>.（或：... are useful ways <b>worth a try</b>. 加上 <i>that are</i> 最清楚。）</p>
+    <p><b class="k">练习 4：</b>If you make a mistake in a game, don't let that <b>stop</b> you from trying again<b>. Keep</b> going!（用破折号 <i>— keep going!</i> 也可以。）</p>
+    <p><b class="k">练习 5：</b>Talking to a pet can make you feel better<b>. Comforting</b> words from your family also help a lot.</p>
+    <p><b class="k">练习 6：</b><b>But most important of all,</b> don't worry too much about one bad test <b>— learn</b> from it and move on.（或者用 <i>Most importantly,</i> 开头，在 <i>test</i> 后打句号。）</p>
+    <p class="hint">意思清楚、语法正确的同义表达都可以，不必逐字和答案一样。</p>
+  </details>
+
+  <footer>FCE（B2）日常练习 · taobao · Unit 6B 城市减压思辨写作批改 · 2026-12-06</footer>
+</main>
+
+<script>
+const key = document.getElementById('key');
+const answerButton = document.getElementById('answers');
+function labelAnswers() {
+  answerButton.textContent = key.open ? '收起参考答案' : '展开参考答案';
+  answerButton.setAttribute('aria-expanded', String(key.open));
+}
+answerButton.setAttribute('aria-controls', 'key');
+labelAnswers();
+answerButton.addEventListener('click', () => { key.open = !key.open; labelAnswers(); });
+key.addEventListener('toggle', labelAnswers);
+document.getElementById('print').addEventListener('click', () => window.print());
+document.querySelectorAll('a.jump').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  const card = document.getElementById('e' + a.dataset.n);
+  if (!card) return;
+  document.querySelectorAll('.exp.flash').forEach(n => n.classList.remove('flash'));
+  card.classList.add('flash');
+  if (matchMedia('(max-width:760px)').matches) {
+    card.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  }
+  setTimeout(() => card.classList.remove('flash'), 1600);
+}));
+</script>
+</body>
+</html>
