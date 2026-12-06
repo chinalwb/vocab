@@ -110,20 +110,20 @@
    "t": 1796043479945
   },
   "s-as-long-as": {
-   "s": "review",
-   "t": 1795874252319
+   "s": "test",
+   "t": 1796526522969
   },
   "s-help-to-increase": {
    "s": "review",
    "t": 1796214212707
   },
   "s-not-getting-sleep": {
-   "s": "review",
-   "t": 1796214507902
+   "s": "test",
+   "t": 1796526537401
   },
   "s-linked-to": {
-   "s": "review",
-   "t": 1796214646458
+   "s": "test",
+   "t": 1796526549696
   },
   "s-past-and-today": {
    "s": "review",
@@ -349,11 +349,11 @@
   },
   "s-as-long-as": {
    "ease": 1.42,
-   "interval": 3,
-   "reps": 2,
+   "interval": 4,
+   "reps": 3,
    "lapses": 2,
-   "due": 20793,
-   "t": 1796297074781
+   "due": 20797,
+   "t": 1796526522281
   },
   "s-help-to-increase": {
    "ease": 1.96,
@@ -365,19 +365,19 @@
   },
   "s-not-getting-sleep": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20793,
-   "t": 1796297092123
+   "due": 20801,
+   "t": 1796526536730
   },
   "s-linked-to": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20793,
-   "t": 1796297108386
+   "due": 20801,
+   "t": 1796526549224
   },
   "s-past-and-today": {
    "ease": 2.5,
@@ -3888,6 +3888,13 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, consuming chocolate is fine, as long as we do not eat too much."
+   },
+   {
+    "t": 1796526522279,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, playing video games is fine, as long as we do not play for too long."
    }
   ],
   "s-help-to-increase": [
@@ -4055,6 +4062,20 @@
     "peek": false,
     "via": "review",
     "ex": "Not eating a proper breakfast, the most important meal of the day, is especially bad for students, our teacher said."
+   },
+   {
+    "t": 1796526530326,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Not getting adequate sleep, the typical eight hours, is especially unhealthy for us, they said."
+   },
+   {
+    "t": 1796526536729,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Not eating a proper breakfast, the most important meal of the day, is especially bad for students, our teacher said."
    }
   ],
   "s-linked-to": [
@@ -4113,11 +4134,40 @@
     "peek": false,
     "via": "review",
     "ex": "Eating too much sugar has also been linked to some health problems, such as tooth decay."
+   },
+   {
+    "t": 1796526544189,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Caffeine has also been linked to certain diseases, such as some types of cancer."
+   },
+   {
+    "t": 1796526549223,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Eating too much sugar has also been linked to some health problems, such as tooth decay."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-past-and-today",
+   "t": 1796526549860,
+   "via": "review"
+  },
+  {
+   "a": "s-linked-to",
+   "t": 1796526537566,
+   "via": "review"
+  },
+  {
+   "a": "s-not-getting-sleep",
+   "t": 1796526523134,
+   "via": "review"
+  },
   {
    "a": "s-as-long-as",
    "t": 1796526491947,
@@ -4126,21 +4176,6 @@
   {
    "a": "s-help-to-increase",
    "t": 1796526457993,
-   "via": "review"
-  },
-  {
-   "a": "s-past-and-today",
-   "t": 1796297128570,
-   "via": "review"
-  },
-  {
-   "a": "s-linked-to",
-   "t": 1796297092808,
-   "via": "review"
-  },
-  {
-   "a": "s-not-getting-sleep",
-   "t": 1796297075929,
    "via": "review"
   },
   {
