@@ -4168,6 +4168,11 @@
  "favs": {},
  "history": [
   {
+   "a": "a-chocolate",
+   "t": 1796536360962,
+   "via": "entry"
+  },
+  {
    "a": "a-city-stress",
    "t": 1796536291809,
    "via": "entry"
@@ -4175,11 +4180,6 @@
   {
    "a": "a-iceland",
    "t": 1796536287792,
-   "via": "entry"
-  },
-  {
-   "a": "a-chocolate",
-   "t": 1796536286984,
    "via": "entry"
   },
   {
