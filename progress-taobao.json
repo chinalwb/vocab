@@ -4168,6 +4168,16 @@
  "favs": {},
  "history": [
   {
+   "a": "a-iceland",
+   "t": 1796536287792,
+   "via": "entry"
+  },
+  {
+   "a": "a-chocolate",
+   "t": 1796536286984,
+   "via": "entry"
+  },
+  {
    "a": "a-earthquake",
    "t": 1796536282849,
    "via": "entry"
@@ -4236,16 +4246,6 @@
    "a": "s-have-to-past",
    "t": 1796043353229,
    "via": "review"
-  },
-  {
-   "a": "a-chocolate",
-   "t": 1795874547302,
-   "via": "entry"
-  },
-  {
-   "a": "a-iceland",
-   "t": 1795861361765,
-   "via": "entry"
   },
   {
    "a": "s-ing-subject",
