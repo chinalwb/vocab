@@ -3670,8 +3670,9 @@ if (VK.reports && VK.reports.repo) {
         alert(`无法读取批改报告（HTTP ${r.status}）。请确认你的 GitHub token 包含 ${VK.reports.repo} 的 Contents 读取权限。`);
         return;
       }
-      const html = await r.text();
-      const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+      const buf = await r.arrayBuffer();
+      const mime = /\.pdf$/i.test(file) ? "application/pdf" : "text/html;charset=utf-8";
+      const blob = new Blob([buf], { type: mime });
       const url = URL.createObjectURL(blob);
       if (isDl) {
         const tmp = document.createElement("a");
