@@ -36,6 +36,11 @@
 40. [有关联:be linked to](#s-linked-to)
 41. [help 后面直接跟动词:help to increase](#s-help-to-increase)
 42. [从古到今:in the past and today](#s-past-and-today)
+43. [worth 前面要加 be 动词:be worth a try](#s-be-worth-a-try)
+44. [let 后面用动词原形:let that make](#s-let-base-verb)
+45. [两件用 either，三件以上用 any:any of these ways](#s-either-vs-any)
+46. [两句完整的话不能只用逗号连](#s-comma-splice)
+47. [exhaust（尾气）和 exhaustion（疲惫）](#s-exhaust-exhaustion)
 
 ---
 
@@ -1539,3 +1544,226 @@ neglect 和 ignore 有什么不同？
    从过去到现在,全世界的人都在踢足球。
 
 相关条目:[说一件事当主语,用 -ing:Not getting sleep is…](#s-not-getting-sleep) · [有关联:be linked to](#s-linked-to) · [help 后面直接跟动词:help to increase](#s-help-to-increase) —— 同一段发言里的另外三处。 · [咖啡因:好处和坏处](#o-caffeine) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-be-worth-a-try"></a>
+## worth 前面要加 be 动词:be worth a try
+
+- 日期:2026-12-06
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> If the area is not spacious enough for any of these things, take a shower, call a friend, are useful ways that definitely worth a try.
+
+这是「城市减压」思辨作文里的一句：想到市中心空间不够大，推荐在家冲个澡、给朋友打个电话。
+
+👍 **做得好:**
+
+- If the area is not spacious enough for any of these things 写得很准确，紧扣「住在市中心」的场景，spacious enough 的词序完全对了。
+- worth a try（值得一试）这个搭配用得很地道。
+
+**问题:**
+
+- ❌ [动词] **that definitely worth a try** → **that are definitely worth a try**。worth 不是动词，前面要加 is 或 are。
+
+一步一步看:
+
+- 第 1 步:看后半句：ways that definitely worth a try。
+- 第 2 步:worth 不是动作，不能自己当动词，它前面必须有 is 或 are（像 *It is worth a try*）。
+- 第 3 步:这里说的是很多个办法（ways，复数），所以加 **are**：**that are definitely worth a try**。
+- 第 4 步:前半句把两个动作放主语位置，也顺手改成 **taking** a shower **and calling** a friend。
+
+**改好的句子:**
+
+1. If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that **are definitely worth a try**.
+   如果周围没有足够宽敞的地方做这些事，洗个澡、给朋友打个电话也是绝对值得一试的好办法。
+
+**记住这个小规则:**
+
+- 写 worth 时问自己：worth 前面有没有加上 is 或 are？
+
+2. If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that **are definitely worth a try**.
+   如果天气不够暖和、没法在外面游泳，去科技馆和在家烤饼干也是绝对值得一试的好点子。
+
+相关条目:[动作当主语,用 -ing:Reinforcing old buildings is…](#s-ing-subject) —— 同一句里的 taking / calling 规则。 · [let 后面用动词原形:let that make](#s-let-base-verb) · [两件用 either，三件以上用 any:any of these ways](#s-either-vs-any) · [两句完整的话不能只用逗号连](#s-comma-splice) · [exhaust（尾气）和 exhaustion（疲惫）](#s-exhaust-exhaustion) —— 同一篇作文里的另外四处。 · [城市里怎么减压，科技能帮上什么忙](#a-city-stress) —— 这篇文章改好后的全文。
+
+---
+
+<a id="s-let-base-verb"></a>
+## let 后面用动词原形:let that make
+
+- 日期:2026-12-06
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> Overall, if you are very stressed, don't let that makes you unhappy, get yourself together!
+
+这是「城市减压」思辨作文第一段的结尾：鼓励大家别被压力弄得不开心，要振作起来。
+
+👍 **做得好:**
+
+- 用 Overall 给第一段收尾，结构很清楚。
+- 后面第九句你写对了 makes you feel energetic，说明你已经知道 make 后面用动词原形。
+
+**问题:**
+
+- ❌ [动词] **let that makes** → **let that make**。let 后面用动词原形，不加 s。
+
+一步一步看:
+
+- 第 1 步:看 **let that makes you unhappy**。
+- 第 2 步:let 和 make 一样，后面的动作直接用原形（不加 s、不加 -ing、不加 to），不管前面是不是 that。
+- 第 3 步:所以把 makes 改成 **make**：**don't let that make you unhappy**。
+- 第 4 步:后面的 Get yourself together! 是另一句完整的话，文章里用句号分开。
+
+**改好的句子:**
+
+1. Overall, if you are very stressed, don't **let that make** you unhappy.
+   总的来说，如果你压力很大，不要让它让你不开心。
+
+**记住这个小规则:**
+
+- 写 let 或 make 时问自己：后面的动作有没有不小心多加了 -s？
+
+2. Overall, if you make a mistake in a match, don't **let that make** you give up.
+   总的来说，如果你在比赛里犯了错，不要让它让你放弃。
+
+相关条目:[worth 前面要加 be 动词:be worth a try](#s-be-worth-a-try) · [两件用 either，三件以上用 any:any of these ways](#s-either-vs-any) · [两句完整的话不能只用逗号连](#s-comma-splice) · [exhaust（尾气）和 exhaustion（疲惫）](#s-exhaust-exhaustion) —— 同一篇作文里的另外四处。 · [城市里怎么减压，科技能帮上什么忙](#a-city-stress) —— 这篇文章改好后的全文。
+
+---
+
+<a id="s-either-vs-any"></a>
+## 两件用 either，三件以上用 any:any of these ways
+
+- 日期:2026-12-06
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> For instance, if someone is overstressed, running around the block, play basketball with friends, do yoga, either of these ways can relax his body and ease his mind.
+
+这是「城市减压」思辨作文里的一句：举了三种运动减压的例子，说哪一种都能放松身心。
+
+👍 **做得好:**
+
+- relax his body and ease his mind 写得很有画面感，读起来非常顺耳。
+- overstressed 和 running around the block 用词很地道。
+
+**问题:**
+
+- ❌ [搭配] **either of these ways** → **Any of these ways**。前面列了三件事，三件或以上用 any，两件才用 either。
+
+一步一步看:
+
+- 第 1 步:数一数你前面列了几种运动：跑步（1）、打篮球（2）、做瑜伽（3）——一共三种。
+- 第 2 步:either 只能用在**两件事**里选一个（二选一）；三件或更多时，要用 **any**。
+- 第 3 步:所以把 either of these ways 改成 **Any of these ways**。
+- 第 4 步:原句太长挤在一起，文章里拆成两句，前面三个动作也统一成 -ing（running, playing, or doing）。
+
+**改好的句子:**
+
+1. **Any of these ways** can relax their body and ease their mind.
+   这些办法中的任何一种都能放松身体、舒缓心情。
+
+**记住这个小规则:**
+
+- 写 either 之前数一数：前面只有两件事吗？三件或以上用 any。
+
+2. **Any of these hobbies** can relax your mind and bring you joy after school.
+   这些爱好中的任何一种都能在放学后放松心情、带给你快乐。
+
+相关条目:[并列结构:列几件事时,每件事用同一个样子](#s-same-shape-list) —— 同一句里的 running / playing / doing 规则。 · [worth 前面要加 be 动词:be worth a try](#s-be-worth-a-try) · [let 后面用动词原形:let that make](#s-let-base-verb) · [两句完整的话不能只用逗号连](#s-comma-splice) · [exhaust（尾气）和 exhaustion（疲惫）](#s-exhaust-exhaustion) —— 同一篇作文里的另外四处。 · [城市里怎么减压，科技能帮上什么忙](#a-city-stress) —— 这篇文章改好后的全文。
+
+---
+
+<a id="s-comma-splice"></a>
+## 两句完整的话不能只用逗号连
+
+- 日期:2026-12-06
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> Different kinds of social media can be used to help reduce stress, comfort and cosy remarks from other people can give you encouragement and confidence.
+
+这是「城市减压」思辨作文第二段的第一句：回答科技怎么帮助减压，先说社交媒体。
+
+👍 **做得好:**
+
+- can be used to help reduce stress 被动语态准确，直接回应题目。
+- give you encouragement and confidence 搭配自然又准确。
+
+**问题:**
+
+- ❌ [标点] **reduce stress, comfort** → **reduce stress. Comforting**。前后都是完整的一句话，中间要打句号，不能只放一个逗号。
+
+一步一步看:
+
+- 第 1 步:看逗号前面：Different kinds of social media can be used to help reduce stress.——主语、动词、意思全都有了，已经是一句完整的话。
+- 第 2 步:看逗号后面：... remarks from other people can give you encouragement and confidence.——又是一句完整的话。
+- 第 3 步:英文里，两句完整的话中间不能只放一个逗号，要在 stress 后面打句号，下一句开头大写。
+- 第 4 步:顺手把 comfort and cosy remarks 改成更自然的 **Comforting and warm comments**（comforting 是形容词「安慰人的」）。
+
+**改好的句子:**
+
+1. Different kinds of social media can be used to help reduce **stress. Comforting** and warm comments from other people can give you encouragement and confidence.
+   不同种类的社交媒体都可以用来帮助减压。来自他人的安慰和温暖留言能给你鼓励和信心。
+
+**记住这个小规则:**
+
+- 打逗号前问自己：前面已经是一句完整的话了吗？是的话就打句号，别只用逗号粘着。
+
+2. Different kinds of team sports can be used to build **friendship. Friendly** and helpful teammates can give you support and confidence.
+   不同种类的团队运动都可以用来建立友谊。友好又乐于助人的队友能给你支持和信心。
+
+相关条目:[worth 前面要加 be 动词:be worth a try](#s-be-worth-a-try) · [let 后面用动词原形:let that make](#s-let-base-verb) · [两件用 either，三件以上用 any:any of these ways](#s-either-vs-any) · [exhaust（尾气）和 exhaustion（疲惫）](#s-exhaust-exhaustion) —— 同一篇作文里的另外四处。 · [城市里怎么减压，科技能帮上什么忙](#a-city-stress) —— 这篇文章改好后的全文。
+
+---
+
+<a id="s-exhaust-exhaustion"></a>
+## exhaust（尾气）和 exhaustion（疲惫）
+
+- 日期:2026-12-06
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> Steaming hot water can wash all the exhaust and bad-temper away.
+
+这是「城市减压」思辨作文里的一句：说洗个热水澡能把累和坏心情都冲走。
+
+👍 **做得好:**
+
+- Steaming hot water can wash ... away 画面感特别强，像在看电影一样！
+
+**问题:**
+
+- ❌ [搭配] **exhaust** → **exhaustion**。exhaust 当名词是「汽车尾气」，「疲惫」要用 exhaustion。
+
+一步一步看:
+
+- 第 1 步:你想说热水能冲走所有的「疲惫」和「坏心情」。
+- 第 2 步:exhaust 当名词时指的是汽车排出来的「尾气」；表示「筋疲力尽、疲惫」的名词要加 -ion，写成 **exhaustion**。
+- 第 3 步:顺手把 bad-temper 改成 **bad mood**（bad temper 不用连字符，而且多指爱发脾气的性格；坏心情用 bad mood）。
+
+**改好的句子:**
+
+1. Steaming hot water can wash all the **exhaustion** and bad mood away.
+   冒着热气的热水能把所有的疲惫和坏心情都冲走。
+
+**记住这个小规则:**
+
+- 写「疲惫」时问自己：我加了 -ion 写成 exhaustion 吗？
+
+2. A good night's sleep can wash all the **exhaustion** and worry away after a busy week at school.
+   忙碌的一周上学之后，睡个好觉能把所有的疲惫和烦恼都冲走。
+
+相关条目:[worth 前面要加 be 动词:be worth a try](#s-be-worth-a-try) · [let 后面用动词原形:let that make](#s-let-base-verb) · [两件用 either，三件以上用 any:any of these ways](#s-either-vs-any) · [两句完整的话不能只用逗号连](#s-comma-splice) —— 同一篇作文里的另外四处。 · [城市里怎么减压，科技能帮上什么忙](#a-city-stress) —— 这篇文章改好后的全文。
