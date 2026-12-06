@@ -3620,7 +3620,7 @@ function paintSync(){
     el.innerHTML = `<h3>同步到 GitHub</h3>` +
       `<p>进度、复习记录和自测结果存进 ${esc(VK.sync.repo)} 的 <code>${esc(VK.sync.branch)}</code> 分支,${SHARED}。自测里写的句子原文不上传${SP_SYNC ? ";专项练习的答案原样上传" : ""}。` +
       `需要一个 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a>:` +
-      `Repository access 只选 ${esc(VK.sync.repo)},Permissions 里 Contents 设为 Read and write。token 只存在这个浏览器里。</p>` +
+      `Repository access 选 ${esc(VK.sync.repo)}${VK.reports && VK.reports.repo !== VK.sync.repo ? "（以及 " + esc(VK.reports.repo) + " 用于查看批改报告）" : ""},Permissions 里 Contents 设为 Read and write。token 只存在这个浏览器里。</p>` +
       `<div class="row"><input type="password" id="gh-token" placeholder="github_pat_…" autocomplete="off"><button class="btn" type="button" id="gh-save">连接</button></div>`;
     el.querySelector("#gh-save").addEventListener("click", () => {
       const v = el.querySelector("#gh-token").value.trim();
@@ -3638,6 +3638,55 @@ function paintSync(){
   el.querySelector("#gh-now").addEventListener("click", () => syncNow());
   el.querySelector("#gh-off").addEventListener("click", () => {
     store.set("vk.gh", ""); store.set("vk.sync", "{}"); syncState = {}; paintSync();
+  });
+}
+
+// ── Private reports: fetch HTML reports from a private GitHub repo (VK.reports) using the same PAT ──
+if (VK.reports && VK.reports.repo) {
+  document.addEventListener("click", async e => {
+    const a = e.target.closest("a[data-report]");
+    if (!a) return;
+    e.preventDefault();
+    const token = ghToken();
+    if (!token) {
+      alert(`请先在「练习与同步」里连接 GitHub token（包含 ${VK.reports.repo} 的 Contents 读取权限），就能打开或下载批改报告。`);
+      return;
+    }
+    const file = a.dataset.report;
+    const isDl = a.dataset.download === "1";
+    const fullPath = (VK.reports.dir ? VK.reports.dir.replace(/\/+$/, "") + "/" : "") + file;
+    const encodedPath = fullPath.split("/").map(encodeURIComponent).join("/");
+    const branch = VK.reports.branch || "main";
+    const apiUrl = `https://api.github.com/repos/${VK.reports.repo}/contents/${encodedPath}?ref=${encodeURIComponent(branch)}`;
+    // Open tab synchronously before await so Safari / iPad doesn't block the popup
+    const win = isDl ? null : window.open("", "_blank");
+    try {
+      const r = await fetch(apiUrl, {
+        cache: "no-store",
+        headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github.raw+json" }
+      });
+      if (!r.ok) {
+        if (win) win.close();
+        alert(`无法读取批改报告（HTTP ${r.status}）。请确认你的 GitHub token 包含 ${VK.reports.repo} 的 Contents 读取权限。`);
+        return;
+      }
+      const html = await r.text();
+      const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      if (isDl) {
+        const tmp = document.createElement("a");
+        tmp.href = url; tmp.download = file;
+        document.body.append(tmp); tmp.click(); tmp.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+      } else if (win) {
+        win.location.href = url;
+      } else {
+        window.open(url, "_blank", "noopener");
+      }
+    } catch (err) {
+      if (win) win.close();
+      alert("读取批改报告失败：" + (err && err.message || err));
+    }
   });
 }
 

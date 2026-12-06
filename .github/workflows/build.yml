@@ -57,8 +57,6 @@ jobs:
             cp "$d/data.json" "$d/meta.json" "_site/$(basename "$d")/"
             # pictures the page uses (site.json "logo")
             find "$d" -maxdepth 1 \( -name '*.jpg' -o -name '*.png' -o -name '*.webp' \) -exec cp {} "_site/$(basename "$d")/" \;
-            # attached writing reports linked from essays.md
-            [ -d "$d/reports" ] && cp -r "$d/reports" "_site/$(basename "$d")/"
           done
 
       - uses: actions/upload-pages-artifact@v3
