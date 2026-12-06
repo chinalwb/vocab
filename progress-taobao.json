@@ -357,11 +357,11 @@
   },
   "s-help-to-increase": {
    "ease": 1.96,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 1,
-   "due": 20792,
-   "t": 1796363723778
+   "due": 20796,
+   "t": 1796526491446
   },
   "s-not-getting-sleep": {
    "ease": 2.5,
@@ -3881,6 +3881,13 @@
     "peek": false,
     "via": "review",
     "ex": "All in all, playing video games is fine, as long as we do not play for too long."
+   },
+   {
+    "t": 1796526508743,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "All in all, consuming chocolate is fine, as long as we do not eat too much."
    }
   ],
   "s-help-to-increase": [
@@ -3946,6 +3953,13 @@
     "peek": false,
     "via": "review",
     "ex": "For instance, it can help to ease muscle pain, and it can help to increase alertness."
+   },
+   {
+    "t": 1796526491444,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "For instance, reading every day can help to build your vocabulary, and it can help to improve your writing."
    }
   ],
   "s-past-and-today": [
@@ -4105,6 +4119,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-as-long-as",
+   "t": 1796526491947,
+   "via": "review"
+  },
+  {
    "a": "s-help-to-increase",
    "t": 1796526457993,
    "via": "review"
@@ -4122,11 +4141,6 @@
   {
    "a": "s-not-getting-sleep",
    "t": 1796297075929,
-   "via": "review"
-  },
-  {
-   "a": "s-as-long-as",
-   "t": 1796297047135,
    "via": "review"
   },
   {
