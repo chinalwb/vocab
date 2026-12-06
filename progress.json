@@ -492,6 +492,10 @@
   "ielts-looks-out-at": {
    "s": "review",
    "t": 1796174278189
+  },
+  "news-outlets": {
+   "s": "review",
+   "t": 1796542034830
   }
  },
  "cards": {
@@ -14345,6 +14349,11 @@
  },
  "history": [
   {
+   "a": "news-outlets",
+   "t": 1796542029350,
+   "via": "entry"
+  },
+  {
    "a": "ielts-call-in-at",
    "t": 1796436545553,
    "via": "entry"
@@ -14562,11 +14571,6 @@
   {
    "a": "ielts-mediaeval-medieval",
    "t": 1795704899257,
-   "via": "entry"
-  },
-  {
-   "a": "news-outlets",
-   "t": 1795704890121,
    "via": "entry"
   },
   {
