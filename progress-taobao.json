@@ -4168,6 +4168,11 @@
  "favs": {},
  "history": [
   {
+   "a": "a-earthquake",
+   "t": 1796536978205,
+   "via": "entry"
+  },
+  {
    "a": "a-chocolate",
    "t": 1796536360962,
    "via": "entry"
@@ -4180,11 +4185,6 @@
   {
    "a": "a-iceland",
    "t": 1796536287792,
-   "via": "entry"
-  },
-  {
-   "a": "a-earthquake",
-   "t": 1796536282849,
    "via": "entry"
   },
   {
