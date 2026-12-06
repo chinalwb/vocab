@@ -12,5 +12,10 @@
     "branch": "progress",
     "path": "progress-taobao.json"
   },
+  "reports": {
+    "repo": "chinalwb/vocab-data",
+    "branch": "main",
+    "dir": "reports/taobao"
+  },
   "css": "duo.css"
 }

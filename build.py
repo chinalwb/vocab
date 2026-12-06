@@ -143,10 +143,11 @@ def inline(t):
     t = re.sub(r"\[(.+?)\]\(#([^)]+)\)", r'<a class="xref" href="#\2" data-ref="\2">\1</a>', t)
     # a link out (用户 2026-10-31: a 文章's review page), in a new tab; only the web page renders it
     t = re.sub(r"\[(.+?)\]\((https://[^)\s]+)\)", r'<a class="ext" href="\2" target="_blank" rel="noopener">\1 ↗</a>', t)
-    # relative report links (e.g. reports/001地震思辨批改.html): open in new tab + direct download
+    # report links (e.g. reports/001地震思辨批改.html): open in new tab + direct download;
+    # when site.json configures a private reports repo, template.html fetches them via GitHub API with the PAT
     t = re.sub(
-        r"\[(.+?)\]\((reports/[^)\s]+)\)",
-        r'<a class="ext" href="\2" target="_blank" rel="noopener">\1 ↗</a> · <a class="ext" href="\2" download>下载</a>',
+        r"\[(.+?)\]\(reports/([^)\s]+)\)",
+        r'<a class="ext" href="reports/\2" data-report="\2" target="_blank" rel="noopener">\1 ↗</a> · <a class="ext" href="reports/\2" data-report="\2" data-download="1" download>下载</a>',
         t,
     )
     t = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", t)
