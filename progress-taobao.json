@@ -4197,6 +4197,15 @@
     "via": "entry",
     "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
    }
+  ],
+  "s-let-base-verb": [
+   {
+    "t": 1796645618191,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Overall, if you are very stressed, don't let that make you unhappy."
+   }
   ]
  },
  "favs": {},
