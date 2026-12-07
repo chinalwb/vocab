@@ -4205,19 +4205,33 @@
     "peek": false,
     "via": "entry",
     "ex": "Overall, if you are very stressed, don't let that make you unhappy."
+   },
+   {
+    "t": 1796645654031,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
+   },
+   {
+    "t": 1796645665513,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Overall, if you are very stressed, don't let that make you unhappy."
    }
   ]
  },
  "favs": {},
  "history": [
   {
-   "a": "s-be-worth-a-try",
-   "t": 1796645538830,
+   "a": "s-let-base-verb",
+   "t": 1796645657968,
    "via": "entry"
   },
   {
-   "a": "s-let-base-verb",
-   "t": 1796645398688,
+   "a": "s-be-worth-a-try",
+   "t": 1796645538830,
    "via": "entry"
   },
   {
