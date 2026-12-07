@@ -4163,6 +4163,15 @@
     "via": "review",
     "ex": "Eating too much sugar has also been linked to some health problems, such as tooth decay."
    }
+  ],
+  "s-be-worth-a-try": [
+   {
+    "t": 1796645467253,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try."
+   }
   ]
  },
  "favs": {},
