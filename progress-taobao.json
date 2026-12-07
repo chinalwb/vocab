@@ -132,6 +132,10 @@
   "s-be-worth-a-try": {
    "s": "review",
    "t": 1796645588183
+  },
+  "s-let-base-verb": {
+   "s": "review",
+   "t": 1796645692710
   }
  },
  "cards": {
@@ -4219,6 +4223,13 @@
     "peek": false,
     "via": "entry",
     "ex": "Overall, if you are very stressed, don't let that make you unhappy."
+   },
+   {
+    "t": 1796645692709,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
    }
   ]
  },
