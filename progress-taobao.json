@@ -406,6 +406,14 @@
    "lapses": 2,
    "due": 20795,
    "t": 1796646166760
+  },
+  "s-be-worth-a-try": {
+   "ease": 1.96,
+   "interval": 1,
+   "reps": 0,
+   "lapses": 1,
+   "due": 20795,
+   "t": 1796646199158
   }
  },
  "newDay": 0,
@@ -4225,6 +4233,20 @@
     "ok": true,
     "peek": false,
     "via": "entry",
+    "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
+   },
+   {
+    "t": 1796646180526,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try."
+   },
+   {
+    "t": 1796646199157,
+    "ok": false,
+    "peek": false,
+    "via": "review",
     "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
    }
   ],
