@@ -128,6 +128,10 @@
   "s-past-and-today": {
    "s": "review",
    "t": 1796214715987
+  },
+  "s-be-worth-a-try": {
+   "s": "review",
+   "t": 1796645588183
   }
  },
  "cards": {
@@ -4185,6 +4189,13 @@
     "peek": false,
     "via": "entry",
     "ex": "If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try."
+   },
+   {
+    "t": 1796645588182,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
    }
   ]
  },
