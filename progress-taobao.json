@@ -414,6 +414,30 @@
    "lapses": 1,
    "due": 20795,
    "t": 1796646199158
+  },
+  "s-let-base-verb": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20795,
+   "t": 1796646218604
+  },
+  "s-either-vs-any": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20795,
+   "t": 1796646239452
+  },
+  "s-comma-splice": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20795,
+   "t": 1796646269923
   }
  },
  "newDay": 0,
@@ -4278,6 +4302,20 @@
     "peek": false,
     "via": "entry",
     "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
+   },
+   {
+    "t": 1796646208740,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Overall, if you are very stressed, don't let that make you unhappy."
+   },
+   {
+    "t": 1796646218603,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
    }
   ],
   "s-either-vs-any": [
@@ -4307,6 +4345,20 @@
     "ok": true,
     "peek": false,
     "via": "entry",
+    "ex": "Any of these hobbies can relax your mind and bring you joy after school."
+   },
+   {
+    "t": 1796646228406,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Any of these ways can relax their body and ease their mind."
+   },
+   {
+    "t": 1796646239450,
+    "ok": true,
+    "peek": false,
+    "via": "review",
     "ex": "Any of these hobbies can relax your mind and bring you joy after school."
    }
   ],
@@ -4354,11 +4406,45 @@
     "peek": false,
     "via": "entry",
     "ex": "Different kinds of team sports can be used to build friendship. Friendly and helpful teammates can give you support and confidence."
+   },
+   {
+    "t": 1796646254119,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Different kinds of social media can be used to help reduce stress. Comforting and warm comments from other people can give you encouragement and confidence."
+   },
+   {
+    "t": 1796646269921,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Different kinds of team sports can be used to build friendship. Friendly and helpful teammates can give you support and confidence."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-exhaust-exhaustion",
+   "t": 1796646270317,
+   "via": "review"
+  },
+  {
+   "a": "s-comma-splice",
+   "t": 1796646240189,
+   "via": "review"
+  },
+  {
+   "a": "s-either-vs-any",
+   "t": 1796646219656,
+   "via": "review"
+  },
+  {
+   "a": "s-let-base-verb",
+   "t": 1796646201805,
+   "via": "review"
+  },
   {
    "a": "s-be-worth-a-try",
    "t": 1796646167691,
@@ -4368,26 +4454,6 @@
    "a": "s-past-and-today",
    "t": 1796646139667,
    "via": "review"
-  },
-  {
-   "a": "s-comma-splice",
-   "t": 1796646039154,
-   "via": "entry"
-  },
-  {
-   "a": "s-exhaust-exhaustion",
-   "t": 1796645990929,
-   "via": "entry"
-  },
-  {
-   "a": "s-either-vs-any",
-   "t": 1796645786058,
-   "via": "entry"
-  },
-  {
-   "a": "s-let-base-verb",
-   "t": 1796645657968,
-   "via": "entry"
   },
   {
    "a": "a-city-stress",
