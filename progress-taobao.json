@@ -144,6 +144,10 @@
   "s-exhaust-exhaustion": {
    "s": "review",
    "t": 1796646037644
+  },
+  "s-comma-splice": {
+   "s": "review",
+   "t": 1796646137060
   }
  },
  "cards": {
@@ -396,12 +400,12 @@
    "t": 1796526549224
   },
   "s-past-and-today": {
-   "ease": 1.96,
+   "ease": 1.42,
    "interval": 1,
    "reps": 0,
-   "lapses": 1,
-   "due": 20794,
-   "t": 1796526590969
+   "lapses": 2,
+   "due": 20795,
+   "t": 1796646166760
   }
  },
  "newDay": 0,
@@ -4048,6 +4052,20 @@
     "peek": false,
     "via": "review",
     "ex": "Football has been played all around the world, in the past and today."
+   },
+   {
+    "t": 1796646149615,
+    "ok": false,
+    "peek": false,
+    "via": "review",
+    "ex": "Caffeine has been used all around the world, in the past and today."
+   },
+   {
+    "t": 1796646166758,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Football has been played all around the world, in the past and today."
    }
   ],
   "s-not-getting-sleep": [
@@ -4307,11 +4325,28 @@
     "peek": false,
     "via": "entry",
     "ex": "Different kinds of social media can be used to help reduce stress. Comforting and warm comments from other people can give you encouragement and confidence."
+   },
+   {
+    "t": 1796646137059,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Different kinds of team sports can be used to build friendship. Friendly and helpful teammates can give you support and confidence."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-be-worth-a-try",
+   "t": 1796646167691,
+   "via": "review"
+  },
+  {
+   "a": "s-past-and-today",
+   "t": 1796646139667,
+   "via": "review"
+  },
   {
    "a": "s-comma-splice",
    "t": 1796646039154,
@@ -4333,11 +4368,6 @@
    "via": "entry"
   },
   {
-   "a": "s-be-worth-a-try",
-   "t": 1796645538830,
-   "via": "entry"
-  },
-  {
    "a": "a-city-stress",
    "t": 1796547499303,
    "via": "entry"
@@ -4356,11 +4386,6 @@
    "a": "a-earthquake",
    "t": 1796537684163,
    "via": "entry"
-  },
-  {
-   "a": "s-past-and-today",
-   "t": 1796526549860,
-   "via": "review"
   },
   {
    "a": "s-linked-to",
