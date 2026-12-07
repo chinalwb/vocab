@@ -4299,6 +4299,15 @@
     "via": "entry",
     "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
    }
+  ],
+  "s-comma-splice": [
+   {
+    "t": 1796646087402,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Different kinds of social media can be used to help reduce stress. Comforting and warm comments from other people can give you encouragement and confidence."
+   }
   ]
  },
  "favs": {},
