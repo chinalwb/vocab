@@ -4231,6 +4231,15 @@
     "via": "entry",
     "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
    }
+  ],
+  "s-either-vs-any": [
+   {
+    "t": 1796645727680,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Any of these ways can relax their body and ease their mind."
+   }
   ]
  },
  "favs": {},
