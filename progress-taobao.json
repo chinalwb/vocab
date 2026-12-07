@@ -438,6 +438,14 @@
    "lapses": 0,
    "due": 20795,
    "t": 1796646269923
+  },
+  "s-exhaust-exhaustion": {
+   "ease": 2.5,
+   "interval": 1,
+   "reps": 1,
+   "lapses": 0,
+   "due": 20795,
+   "t": 1796646290260
   }
  },
  "newDay": 0,
@@ -4390,6 +4398,20 @@
     "peek": false,
     "via": "entry",
     "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
+   },
+   {
+    "t": 1796646279030,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Steaming hot water can wash all the exhaustion and bad mood away."
+   },
+   {
+    "t": 1796646290258,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
    }
   ],
   "s-comma-splice": [
@@ -4426,6 +4448,21 @@
  "favs": {},
  "history": [
   {
+   "a": "a-chocolate",
+   "t": 1796646309553,
+   "via": "entry"
+  },
+  {
+   "a": "a-city-stress",
+   "t": 1796646308664,
+   "via": "entry"
+  },
+  {
+   "a": "a-iceland",
+   "t": 1796646307030,
+   "via": "entry"
+  },
+  {
    "a": "s-exhaust-exhaustion",
    "t": 1796646270317,
    "via": "review"
@@ -4454,21 +4491,6 @@
    "a": "s-past-and-today",
    "t": 1796646139667,
    "via": "review"
-  },
-  {
-   "a": "a-city-stress",
-   "t": 1796547499303,
-   "via": "entry"
-  },
-  {
-   "a": "a-chocolate",
-   "t": 1796542089308,
-   "via": "entry"
-  },
-  {
-   "a": "a-iceland",
-   "t": 1796542085538,
-   "via": "entry"
   },
   {
    "a": "a-earthquake",
