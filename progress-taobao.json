@@ -136,6 +136,10 @@
   "s-let-base-verb": {
    "s": "review",
    "t": 1796645692710
+  },
+  "s-either-vs-any": {
+   "s": "review",
+   "t": 1796645826985
   }
  },
  "cards": {
@@ -4239,11 +4243,37 @@
     "peek": false,
     "via": "entry",
     "ex": "Any of these ways can relax their body and ease their mind."
+   },
+   {
+    "t": 1796645780789,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "Any of these hobbies can relax your mind and bring you joy after school."
+   },
+   {
+    "t": 1796645798969,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Any of these ways can relax their body and ease their mind."
+   },
+   {
+    "t": 1796645826984,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Any of these hobbies can relax your mind and bring you joy after school."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-either-vs-any",
+   "t": 1796645786058,
+   "via": "entry"
+  },
   {
    "a": "s-let-base-verb",
    "t": 1796645657968,
@@ -4252,11 +4282,6 @@
   {
    "a": "s-be-worth-a-try",
    "t": 1796645538830,
-   "via": "entry"
-  },
-  {
-   "a": "s-either-vs-any",
-   "t": 1796645398197,
    "via": "entry"
   },
   {
