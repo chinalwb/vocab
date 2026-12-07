@@ -4171,6 +4171,20 @@
     "peek": false,
     "via": "entry",
     "ex": "If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try."
+   },
+   {
+    "t": 1796645534484,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
+   },
+   {
+    "t": 1796645551623,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try."
    }
   ]
  },
@@ -4178,7 +4192,7 @@
  "history": [
   {
    "a": "s-be-worth-a-try",
-   "t": 1796645399822,
+   "t": 1796645538830,
    "via": "entry"
   },
   {
