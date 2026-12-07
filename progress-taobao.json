@@ -4265,6 +4265,15 @@
     "via": "entry",
     "ex": "Any of these hobbies can relax your mind and bring you joy after school."
    }
+  ],
+  "s-exhaust-exhaustion": [
+   {
+    "t": 1796645928464,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "Steaming hot water can wash all the exhaustion and bad mood away."
+   }
   ]
  },
  "favs": {},
