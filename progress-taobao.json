@@ -4449,17 +4449,22 @@
  "history": [
   {
    "a": "a-chocolate",
-   "t": 1796646309553,
-   "via": "entry"
-  },
-  {
-   "a": "a-city-stress",
-   "t": 1796646308664,
+   "t": 1796646336195,
    "via": "entry"
   },
   {
    "a": "a-iceland",
-   "t": 1796646307030,
+   "t": 1796646334097,
+   "via": "entry"
+  },
+  {
+   "a": "a-city-stress",
+   "t": 1796646333435,
+   "via": "entry"
+  },
+  {
+   "a": "a-earthquake",
+   "t": 1796646327228,
    "via": "entry"
   },
   {
@@ -4491,11 +4496,6 @@
    "a": "s-past-and-today",
    "t": 1796646139667,
    "via": "review"
-  },
-  {
-   "a": "a-earthquake",
-   "t": 1796537684163,
-   "via": "entry"
   },
   {
    "a": "s-linked-to",
