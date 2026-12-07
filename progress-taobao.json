@@ -4273,6 +4273,20 @@
     "peek": false,
     "via": "entry",
     "ex": "Steaming hot water can wash all the exhaustion and bad mood away."
+   },
+   {
+    "t": 1796645988782,
+    "ok": false,
+    "peek": false,
+    "via": "entry",
+    "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
+   },
+   {
+    "t": 1796646010301,
+    "ok": true,
+    "peek": false,
+    "via": "entry",
+    "ex": "Steaming hot water can wash all the exhaustion and bad mood away."
    }
   ]
  },
@@ -4280,7 +4294,7 @@
  "history": [
   {
    "a": "s-exhaust-exhaustion",
-   "t": 1796645901772,
+   "t": 1796645990929,
    "via": "entry"
   },
   {
