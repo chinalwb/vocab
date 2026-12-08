@@ -433,19 +433,19 @@
   },
   "s-comma-splice": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20795,
-   "t": 1796646269923
+   "due": 20798,
+   "t": 1796731470440
   },
   "s-exhaust-exhaustion": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20795,
-   "t": 1796646290260
+   "due": 20798,
+   "t": 1796731491891
   }
  },
  "newDay": 0,
@@ -4468,6 +4468,20 @@
     "peek": false,
     "via": "review",
     "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
+   },
+   {
+    "t": 1796731485098,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Steaming hot water can wash all the exhaustion and bad mood away."
+   },
+   {
+    "t": 1796731491890,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
    }
   ],
   "s-comma-splice": [
@@ -4505,11 +4519,23 @@
     "peek": false,
     "via": "review",
     "ex": "Different kinds of social media can be used to help reduce stress. Comforting and warm comments from other people can give you encouragement and confidence."
+   },
+   {
+    "t": 1796731470438,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Different kinds of team sports can be used to build friendship. Friendly and helpful teammates can give you support and confidence."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-exhaust-exhaustion",
+   "t": 1796731471137,
+   "via": "review"
+  },
   {
    "a": "s-comma-splice",
    "t": 1796731428410,
@@ -4554,11 +4580,6 @@
    "a": "a-earthquake",
    "t": 1796646327228,
    "via": "entry"
-  },
-  {
-   "a": "s-exhaust-exhaustion",
-   "t": 1796646270317,
-   "via": "review"
   },
   {
    "a": "s-linked-to",
