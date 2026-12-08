@@ -400,28 +400,28 @@
    "t": 1796526549224
   },
   "s-past-and-today": {
-   "ease": 1.42,
+   "ease": 1.3,
    "interval": 1,
    "reps": 0,
-   "lapses": 2,
-   "due": 20795,
-   "t": 1796646166760
+   "lapses": 3,
+   "due": 20796,
+   "t": 1796731339775
   },
   "s-be-worth-a-try": {
    "ease": 1.96,
    "interval": 1,
-   "reps": 0,
+   "reps": 1,
    "lapses": 1,
-   "due": 20795,
-   "t": 1796646199158
+   "due": 20796,
+   "t": 1796731369477
   },
   "s-let-base-verb": {
    "ease": 2.5,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 0,
-   "due": 20795,
-   "t": 1796646218604
+   "due": 20798,
+   "t": 1796731387009
   },
   "s-either-vs-any": {
    "ease": 2.5,
@@ -4106,6 +4106,20 @@
     "peek": false,
     "via": "review",
     "ex": "Football has been played all around the world, in the past and today."
+   },
+   {
+    "t": 1796731330249,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Caffeine has been used all around the world, in the past and today."
+   },
+   {
+    "t": 1796731339772,
+    "ok": false,
+    "peek": false,
+    "via": "review",
+    "ex": "Football has been played all around the world, in the past and today."
    }
   ],
   "s-not-getting-sleep": [
@@ -4280,6 +4294,20 @@
     "peek": false,
     "via": "review",
     "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
+   },
+   {
+    "t": 1796731356616,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try."
+   },
+   {
+    "t": 1796731369476,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
    }
   ],
   "s-let-base-verb": [
@@ -4320,6 +4348,20 @@
    },
    {
     "t": 1796646218603,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
+   },
+   {
+    "t": 1796731378874,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Overall, if you are very stressed, don't let that make you unhappy."
+   },
+   {
+    "t": 1796731387007,
     "ok": true,
     "peek": false,
     "via": "review",
@@ -4368,6 +4410,13 @@
     "peek": false,
     "via": "review",
     "ex": "Any of these hobbies can relax your mind and bring you joy after school."
+   },
+   {
+    "t": 1796731411326,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Any of these ways can relax their body and ease their mind."
    }
   ],
   "s-exhaust-exhaustion": [
@@ -4448,6 +4497,21 @@
  "favs": {},
  "history": [
   {
+   "a": "s-either-vs-any",
+   "t": 1796731387710,
+   "via": "review"
+  },
+  {
+   "a": "s-let-base-verb",
+   "t": 1796731370163,
+   "via": "review"
+  },
+  {
+   "a": "s-be-worth-a-try",
+   "t": 1796731342298,
+   "via": "review"
+  },
+  {
    "a": "s-past-and-today",
    "t": 1796731311778,
    "via": "review"
@@ -4480,21 +4544,6 @@
   {
    "a": "s-comma-splice",
    "t": 1796646240189,
-   "via": "review"
-  },
-  {
-   "a": "s-either-vs-any",
-   "t": 1796646219656,
-   "via": "review"
-  },
-  {
-   "a": "s-let-base-verb",
-   "t": 1796646201805,
-   "via": "review"
-  },
-  {
-   "a": "s-be-worth-a-try",
-   "t": 1796646167691,
    "via": "review"
   },
   {
