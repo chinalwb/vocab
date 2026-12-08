@@ -4448,6 +4448,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-past-and-today",
+   "t": 1796731311778,
+   "via": "review"
+  },
+  {
    "a": "a-chocolate",
    "t": 1796646336195,
    "via": "entry"
@@ -4490,11 +4495,6 @@
   {
    "a": "s-be-worth-a-try",
    "t": 1796646167691,
-   "via": "review"
-  },
-  {
-   "a": "s-past-and-today",
-   "t": 1796646139667,
    "via": "review"
   },
   {
