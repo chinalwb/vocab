@@ -402,10 +402,10 @@
   "s-past-and-today": {
    "ease": 1.3,
    "interval": 1,
-   "reps": 0,
+   "reps": 1,
    "lapses": 3,
-   "due": 20796,
-   "t": 1796731339775
+   "due": 20797,
+   "t": 1796816723296
   },
   "s-be-worth-a-try": {
    "ease": 1.96,
@@ -4141,6 +4141,13 @@
     "peek": false,
     "via": "review",
     "ex": "Caffeine has been used all around the world, in the past and today."
+   },
+   {
+    "t": 1796816723294,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Football has been played all around the world, in the past and today."
    }
   ],
   "s-not-getting-sleep": [
@@ -4553,6 +4560,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-be-worth-a-try",
+   "t": 1796816724303,
+   "via": "review"
+  },
+  {
    "a": "s-past-and-today",
    "t": 1796816684871,
    "via": "review"
@@ -4590,11 +4602,6 @@
   {
    "a": "s-let-base-verb",
    "t": 1796731370163,
-   "via": "review"
-  },
-  {
-   "a": "s-be-worth-a-try",
-   "t": 1796731342298,
    "via": "review"
   },
   {
