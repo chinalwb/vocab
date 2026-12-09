@@ -114,8 +114,8 @@
    "t": 1796526522969
   },
   "s-help-to-increase": {
-   "s": "review",
-   "t": 1796214212707
+   "s": "test",
+   "t": 1796816684706
   },
   "s-not-getting-sleep": {
    "s": "test",
@@ -377,11 +377,11 @@
   },
   "s-help-to-increase": {
    "ease": 1.96,
-   "interval": 3,
-   "reps": 2,
+   "interval": 6,
+   "reps": 3,
    "lapses": 1,
-   "due": 20796,
-   "t": 1796526491446
+   "due": 20802,
+   "t": 1796816684119
   },
   "s-not-getting-sleep": {
    "ease": 2.5,
@@ -4034,6 +4034,13 @@
     "peek": false,
     "via": "review",
     "ex": "For instance, it can help to ease muscle pain, and it can help to increase alertness."
+   },
+   {
+    "t": 1796816684117,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "For instance, reading every day can help to build your vocabulary, and it can help to improve your writing."
    }
   ],
   "s-past-and-today": [
@@ -4127,6 +4134,13 @@
     "peek": false,
     "via": "review",
     "ex": "Football has been played all around the world, in the past and today."
+   },
+   {
+    "t": 1796816702514,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Caffeine has been used all around the world, in the past and today."
    }
   ],
   "s-not-getting-sleep": [
@@ -4539,6 +4553,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-past-and-today",
+   "t": 1796816684871,
+   "via": "review"
+  },
+  {
    "a": "s-help-to-increase",
    "t": 1796816658135,
    "via": "review"
@@ -4576,11 +4595,6 @@
   {
    "a": "s-be-worth-a-try",
    "t": 1796731342298,
-   "via": "review"
-  },
-  {
-   "a": "s-past-and-today",
-   "t": 1796731311778,
    "via": "review"
   },
   {
