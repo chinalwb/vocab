@@ -4532,6 +4532,21 @@
  "favs": {},
  "history": [
   {
+   "a": "s-help-to-increase",
+   "t": 1796816658135,
+   "via": "review"
+  },
+  {
+   "a": "a-earthquake",
+   "t": 1796731548621,
+   "via": "entry"
+  },
+  {
+   "a": "a-iceland",
+   "t": 1796731547205,
+   "via": "entry"
+  },
+  {
    "a": "s-exhaust-exhaustion",
    "t": 1796731471137,
    "via": "review"
@@ -4567,18 +4582,8 @@
    "via": "entry"
   },
   {
-   "a": "a-iceland",
-   "t": 1796646334097,
-   "via": "entry"
-  },
-  {
    "a": "a-city-stress",
    "t": 1796646333435,
-   "via": "entry"
-  },
-  {
-   "a": "a-earthquake",
-   "t": 1796646327228,
    "via": "entry"
   },
   {
@@ -4594,11 +4599,6 @@
   {
    "a": "s-as-long-as",
    "t": 1796526491947,
-   "via": "review"
-  },
-  {
-   "a": "s-help-to-increase",
-   "t": 1796526457993,
    "via": "review"
   },
   {
