@@ -409,11 +409,11 @@
   },
   "s-be-worth-a-try": {
    "ease": 1.96,
-   "interval": 1,
-   "reps": 1,
+   "interval": 3,
+   "reps": 2,
    "lapses": 1,
-   "due": 20796,
-   "t": 1796731369477
+   "due": 20799,
+   "t": 1796816752297
   },
   "s-let-base-verb": {
    "ease": 2.5,
@@ -4336,6 +4336,20 @@
     "peek": false,
     "via": "review",
     "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
+   },
+   {
+    "t": 1796816738032,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If the area is not spacious enough for any of these things, taking a shower and calling a friend are useful ways that are definitely worth a try."
+   },
+   {
+    "t": 1796816752295,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "If the weather is not warm enough for swimming outside, visiting the science museum and baking cookies at home are fun ideas that are definitely worth a try."
    }
   ],
   "s-let-base-verb": [
@@ -4560,13 +4574,13 @@
  "favs": {},
  "history": [
   {
-   "a": "s-be-worth-a-try",
-   "t": 1796816724303,
+   "a": "s-past-and-today",
+   "t": 1796903391115,
    "via": "review"
   },
   {
-   "a": "s-past-and-today",
-   "t": 1796816684871,
+   "a": "s-be-worth-a-try",
+   "t": 1796816724303,
    "via": "review"
   },
   {
