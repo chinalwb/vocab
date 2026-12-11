@@ -134,20 +134,20 @@
    "t": 1796645588183
   },
   "s-let-base-verb": {
-   "s": "review",
-   "t": 1796645692710
+   "s": "test",
+   "t": 1796992342919
   },
   "s-either-vs-any": {
-   "s": "review",
-   "t": 1796645826985
+   "s": "test",
+   "t": 1796992364837
   },
   "s-exhaust-exhaustion": {
-   "s": "review",
-   "t": 1796646037644
+   "s": "test",
+   "t": 1796992413665
   },
   "s-comma-splice": {
-   "s": "review",
-   "t": 1796646137060
+   "s": "test",
+   "t": 1796992392982
   }
  },
  "cards": {
@@ -417,35 +417,35 @@
   },
   "s-let-base-verb": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20798,
-   "t": 1796731387009
+   "due": 20806,
+   "t": 1796992342285
   },
   "s-either-vs-any": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20798,
-   "t": 1796731427644
+   "due": 20806,
+   "t": 1796992364216
   },
   "s-comma-splice": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20798,
-   "t": 1796731470440
+   "due": 20806,
+   "t": 1796992392242
   },
   "s-exhaust-exhaustion": {
    "ease": 2.5,
-   "interval": 3,
-   "reps": 2,
+   "interval": 8,
+   "reps": 3,
    "lapses": 0,
-   "due": 20798,
-   "t": 1796731491891
+   "due": 20806,
+   "t": 1796992408130
   }
  },
  "newDay": 0,
@@ -4429,6 +4429,13 @@
     "peek": false,
     "via": "review",
     "ex": "Overall, if you are very stressed, don't let that make you unhappy."
+   },
+   {
+    "t": 1796992342283,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
    }
   ],
   "s-either-vs-any": [
@@ -4483,6 +4490,20 @@
    },
    {
     "t": 1796731427643,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Any of these hobbies can relax your mind and bring you joy after school."
+   },
+   {
+    "t": 1796992353893,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Any of these ways can relax their body and ease their mind."
+   },
+   {
+    "t": 1796992364215,
     "ok": true,
     "peek": false,
     "via": "review",
@@ -4545,6 +4566,20 @@
     "peek": false,
     "via": "review",
     "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
+   },
+   {
+    "t": 1796992400639,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Steaming hot water can wash all the exhaustion and bad mood away."
+   },
+   {
+    "t": 1796992408129,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "A good night's sleep can wash all the exhaustion and worry away after a busy week at school."
    }
   ],
   "s-comma-splice": [
@@ -4589,11 +4624,45 @@
     "peek": false,
     "via": "review",
     "ex": "Different kinds of team sports can be used to build friendship. Friendly and helpful teammates can give you support and confidence."
+   },
+   {
+    "t": 1796992377861,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Different kinds of social media can be used to help reduce stress. Comforting and warm comments from other people can give you encouragement and confidence."
+   },
+   {
+    "t": 1796992392241,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Different kinds of team sports can be used to build friendship. Friendly and helpful teammates can give you support and confidence."
    }
   ]
  },
  "favs": {},
  "history": [
+  {
+   "a": "s-be-worth-a-try",
+   "t": 1796992417662,
+   "via": "entry"
+  },
+  {
+   "a": "s-exhaust-exhaustion",
+   "t": 1796992393151,
+   "via": "review"
+  },
+  {
+   "a": "s-comma-splice",
+   "t": 1796992365001,
+   "via": "review"
+  },
+  {
+   "a": "s-either-vs-any",
+   "t": 1796992343083,
+   "via": "review"
+  },
   {
    "a": "s-let-base-verb",
    "t": 1796992317447,
@@ -4602,11 +4671,6 @@
   {
    "a": "s-past-and-today",
    "t": 1796903391115,
-   "via": "review"
-  },
-  {
-   "a": "s-be-worth-a-try",
-   "t": 1796816724303,
    "via": "review"
   },
   {
@@ -4623,21 +4687,6 @@
    "a": "a-iceland",
    "t": 1796731547205,
    "via": "entry"
-  },
-  {
-   "a": "s-exhaust-exhaustion",
-   "t": 1796731471137,
-   "via": "review"
-  },
-  {
-   "a": "s-comma-splice",
-   "t": 1796731428410,
-   "via": "review"
-  },
-  {
-   "a": "s-either-vs-any",
-   "t": 1796731387710,
-   "via": "review"
   },
   {
    "a": "a-chocolate",
