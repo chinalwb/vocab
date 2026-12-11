@@ -4422,6 +4422,13 @@
     "peek": false,
     "via": "review",
     "ex": "Overall, if you make a mistake in a match, don't let that make you give up."
+   },
+   {
+    "t": 1796992332599,
+    "ok": true,
+    "peek": false,
+    "via": "review",
+    "ex": "Overall, if you are very stressed, don't let that make you unhappy."
    }
   ],
   "s-either-vs-any": [
