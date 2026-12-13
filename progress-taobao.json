@@ -4658,6 +4658,11 @@
  "favs": {},
  "history": [
   {
+   "a": "s-past-and-today",
+   "t": 1797131107003,
+   "via": "review"
+  },
+  {
    "a": "s-be-worth-a-try",
    "t": 1797044186440,
    "via": "review"
@@ -4680,11 +4685,6 @@
   {
    "a": "s-let-base-verb",
    "t": 1796992317447,
-   "via": "review"
-  },
-  {
-   "a": "s-past-and-today",
-   "t": 1796903391115,
    "via": "review"
   },
   {
