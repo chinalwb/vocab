@@ -5,6 +5,7 @@
 ## 目录
 
 1. [咖啡因:好处和坏处](#o-caffeine)
+2. [给地球供能：太阳能、风能与核能](#o-powering-the-planet)
 
 ---
 
@@ -123,3 +124,83 @@
 - [有关联:be linked to](#s-linked-to) —— tied to attribute → **linked to**
 - [help 后面直接跟动词:help to increase](#s-help-to-increase) —— help a lot for increasing → **help to increase**
 - [从古到今:in the past and today](#s-past-and-today) —— from now and past → **in the past and today**
+
+---
+
+<a id="o-powering-the-planet"></a>
+## 给地球供能：太阳能、风能与核能
+
+- 日期:2026-12-17
+
+**题目:**
+
+一段不看原文的英语课文复述（约 4 分 20 秒）：先提出化石燃料终将用完的问题，再分别讲太阳能、风能、核能的优点和问题，最后总结。
+
+**改好的稿子:**
+
+第 1 段
+
+1. Despite modern society's heavy dependence on fossil fuels, most people are beginning to realize that the supply of these fuels is finite.
+   尽管现代社会高度依赖化石燃料，但大多数人开始意识到这些燃料的供应是有限的。
+2. Researchers are beginning to look for alternative energy sources as oil and other kinds of fossil fuels become more costly and difficult to find.
+   随着石油和其他种类的化石燃料变得越来越昂贵且难以寻找，研究人员开始寻找替代能源。
+3. But which substitute is the right one?
+   但哪一种替代品才是合适的呢？
+
+第 2 段
+
+1. Solar power. Solar panels convert sunlight directly into electricity.
+   太阳能。太阳能电池板能直接把阳光转化为电能。
+2. One of the world's largest solar **plants has** the capacity to generate adequate power for **seventy-five thousand** people.
+   世界上最大的太阳能发电站之一，有能力为七万五千人提供充足的电力。
+3. But nowadays, solar power only provides less than 2% of the whole world's energy.
+   但如今，太阳能仅提供全世界不到 2% 的能源。
+4. This is primarily because the cost of building solar panels is still very high, and solar panels **can't** work well **in bad weather**, such as on cloudy, rainy, and snowy days.
+   这主要是因为建造太阳能电池板的成本仍然很高，而且太阳能电池板在恶劣天气下（比如阴天、雨天和雪天）无法很好地工作。
+5. Advocates of solar space stations say this technology would require a lot of money at first, but eventually it could provide Earth with continuous and clean energy, and it would guarantee everyone on Earth all the energy they will need.
+   太空太阳能发电站的支持者说，这项技术一开始需要投入大量资金，但最终它能够为地球提供持续、清洁的能源，并保证地球上的每个人都能获得所需的全部能源。
+
+第 3 段
+
+1. Wind power. Unlike solar power, wind power **works** well even on cloudy days.
+   风能。与太阳能不同，风能即使在阴天也能很好地工作。
+2. Incentives across the globe have led to a steep increase in wind power.
+   世界各地的激励措施促使风能出现了大幅增长。
+3. Asia **leads the world in wind power, producing as much energy as** 230 large coal-powered plants.
+   亚洲在风能领域领先世界，发出的电量相当于 230 座大型燃煤发电站。
+4. But some people are protesting wind power development.
+   但有些人正在抗议风能开发。
+5. They say that the turbines would ruin the beautiful landscape.
+   他们说风力涡轮机会破坏美丽的风景。
+6. If the wind doesn't blow, the turbines **can't** produce enough energy.
+   如果不刮风，风力涡轮机就发不出足够的电。
+7. At the opposite end, if the wind is too strong, it may produce surplus energy, which **makes** companies sell this energy at a very low price.
+   在另一个极端，如果风太大，它可能会产生过剩的电力，这会使公司以极低的价格出售这些电力。
+8. That is not good for **the** economy.
+   这对经济不好。
+
+第 4 段
+
+1. Nuclear power. In the 1980s and 90s, the use of nuclear power declined due to people's concern about waste and **safety**.
+   核能。在二十世纪八九十年代，由于人们对核废料和安全问题的担忧，核能的使用量下降了。
+2. But today, China and India are beginning to utilize nuclear power on a large scale.
+   但如今，中国和印度开始大规模利用核能。
+3. In Japan, the Fukushima tsunami **caused the nuclear plant to break down**, and it released substantial amounts of radioactive materials, which harmed the ocean.
+   在日本，福岛海啸导致核电站发生故障，释放出大量放射性物质，危害了海洋。
+
+第 5 段
+
+1. **By using** a combination of all these energy sources, we may find ways to reduce and eliminate our dependence on fossil fuels.
+   通过综合使用所有这些能源，我们也许能找到办法减少并消除对化石燃料的依赖。
+
+加粗的是改过的地方。
+
+**这篇的条目:**
+
+- [主语是一样东西或一件事，动词加 -s：One of … has / which makes](#s-one-of-has) —— One of … have → **has**；which make → **which makes**
+- [讲事实用 can't，讲设想才用 could](#s-cant-vs-couldnt) —— couldn't produce / work → **can't produce / work**
+- [导致某事发生：cause + 东西 + to + 动词原形](#s-cause-to-do) —— caused … broken → **caused the nuclear plant to break down**
+- [通过做某事：By + -ing 开头](#s-by-doing) —— Maybe used in … → **By using …**
+- [英语大数字按三位分节：seventy-five thousand](#s-big-numbers-thousand) —— 700… 30… 50,000 → **seventy-five thousand**
+- [恶劣天气里用 in：in bad weather](#s-in-bad-weather) —— on bad weather → **in bad weather**
+- [并列结构:列几件事时,每件事用同一个样子](#s-same-shape-list) —— 之前学过：waste and unsafe → **waste and safety**
