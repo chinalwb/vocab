@@ -41,6 +41,12 @@
 45. [两件用 either，三件以上用 any:any of these ways](#s-either-vs-any)
 46. [两句完整的话不能只用逗号连](#s-comma-splice)
 47. [exhaust（尾气）和 exhaustion（疲惫）](#s-exhaust-exhaustion)
+48. [主语是一样东西或一件事，动词加 -s：One of … has / which makes](#s-one-of-has)
+49. [讲事实用 can't，讲设想才用 could](#s-cant-vs-couldnt)
+50. [导致某事发生：cause + 东西 + to + 动词原形](#s-cause-to-do)
+51. [通过做某事：By + -ing 开头](#s-by-doing)
+52. [英语大数字按三位分节：seventy-five thousand](#s-big-numbers-thousand)
+53. [恶劣天气里用 in：in bad weather](#s-in-bad-weather)
 
 ---
 
@@ -146,7 +152,7 @@
 1. On Saturday, I want to clean my room, finish my homework and, most important of all, **play football with my friends**.
    星期六我想打扫房间、写完作业,最最重要的是,和朋友们踢足球。
 
-相关条目:[its / their 指的是谁](#s-its-their) · [文章"讲了"什么,用 describes](#s-tell-describe) —— 同一篇火山总结里的另外两处,每条只练一个点。
+相关条目:[its / their 指的是谁](#s-its-their) · [文章"讲了"什么,用 describes](#s-tell-describe) —— 同一篇火山总结里的另外两处,每条只练一个点。 · [给地球供能：太阳能、风能与核能](#o-powering-the-planet) —— 口语复述里也用到了同一条规则：waste and safety。
 
 **提升:也可以这样说**
 
@@ -1767,3 +1773,283 @@ neglect 和 ignore 有什么不同？
    忙碌的一周上学之后，睡个好觉能把所有的疲惫和烦恼都冲走。
 
 相关条目:[worth 前面要加 be 动词:be worth a try](#s-be-worth-a-try) · [let 后面用动词原形:let that make](#s-let-base-verb) · [两件用 either，三件以上用 any:any of these ways](#s-either-vs-any) · [两句完整的话不能只用逗号连](#s-comma-splice) —— 同一篇作文里的另外四处。 · [城市里怎么减压，科技能帮上什么忙](#a-city-stress) —— 这篇文章改好后的全文。
+
+---
+
+<a id="s-one-of-has"></a>
+## 主语是一样东西或一件事，动词加 -s：One of … has / which makes
+
+- 日期:2026-12-17
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> One of the world's largest solar panels have the capacity to generate adequate power for…
+> …it may produce surplus energy, which make the company sell this energy at a very low price.
+
+这是一次关于新能源（太阳能、风能、核能）的英语口语复述里的两句话。
+
+👍 **做得好:**
+
+- **the capacity to generate adequate power** 和 **surplus energy** 都是很地道的 B2 表达，意思说得非常清楚。
+- 用 which 把前面的情况和后面的结果连起来，句子的逻辑很顺。
+
+**问题:**
+
+- ❌ [动词] **One of … have** → **One of … has**；**which make** → **which makes**。主语是「其中一个」或指前面整件事的 which，都算单数，后面的动词要变成 has 或加 -s。
+
+一步一步看:
+
+- 第 1 步:看第一句开头：One of the world's largest solar plants。虽然 plants 是复数，但真正的主语是最前面的 **One**（其中一个），只有一个，所以 have 改成 **has**。
+- 第 2 步:看第二句里的 which：它指的是前面「产生多余电力」这**一整件事**。一件事也是单数，所以 make 要加 -s，变成 **makes**。
+- 第 3 步:说话时，把 **has**、**makes**、**works** 末尾的 /s/ 或 /z/ 音读清楚，不要被后面的词吞掉。
+- 第 4 步:第一句里的 solar panels（一块太阳能板）顺手改成 **solar plants**（太阳能发电站），这样才发得出几万人的电。
+
+**改好的句子:**
+
+1. One of the world's largest solar plants **has** the capacity to generate adequate power for seventy-five thousand people.
+   世界上最大的太阳能发电站之一，有能力为七万五千人提供充足的电力。
+
+**记住这个小规则:**
+
+- 主语是 One of …、不可数名词（如 wind power）或指前面整件事的 which 时，问自己：后面的动词有没有变成 has 或加 -s？
+
+2. One of our city's biggest parks **has** a wide running track, which **makes** it a popular place for families at weekends.
+   我们城市最大的公园之一有一条宽阔的跑道，这让它成了周末很受家庭欢迎的地方。
+
+相关条目:[讲事实用 can't，讲设想才用 could](#s-cant-vs-couldnt) · [导致某事发生：cause + 东西 + to + 动词原形](#s-cause-to-do) · [通过做某事：By + -ing 开头](#s-by-doing) · [英语大数字按三位分节：seventy-five thousand](#s-big-numbers-thousand) · [恶劣天气里用 in：in bad weather](#s-in-bad-weather) —— 同一段口语复述里的另外五处。 · [给地球供能：太阳能、风能与核能](#o-powering-the-planet) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-cant-vs-couldnt"></a>
+## 讲事实用 can't，讲设想才用 could
+
+- 日期:2026-12-17
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> If the wind doesn't blow, the turbines couldn't produce enough energy.
+> …and solar panels couldn't work well in bad weather…
+
+这是新能源口语复述里讲太阳能和风能缺点时的两句话。
+
+👍 **做得好:**
+
+- 前面讲太阳能太空站的设想时，你说对了 *this technology would require… it could provide…*，说明你已经知道怎么用 could / would 讲设想了！
+- 用 If the wind doesn't blow, … 来引出风能的缺点，条件和结果都很清楚。
+
+**问题:**
+
+- ❌ [动词] **the turbines couldn't produce** → **the turbines can't produce**。这里说的是现在就成立的事实（而且前面是 if + 现在时），要用 can't，不用 couldn't。
+
+一步一步看:
+
+- 第 1 步:先看这句话讲的是「现在就会发生的事实」，还是「别人还没实现的设想」。
+- 第 2 步:不刮风、涡轮机就发不出足够的电，这是现在就成立的事实；而且前面写的是 If the wind doesn't blow（一般现在时）。
+- 第 3 步:所以后面不用 couldn't，改成 **can't**：the turbines can't produce enough energy。
+- 第 4 步:只有讲未来的设想，或转述别人的想象（比如太空发电站 *could provide Earth with clean energy*）时，才用 could / would。
+
+**改好的句子:**
+
+1. If the wind doesn't blow, the turbines **can't** produce enough energy.
+   如果不刮风，风力涡轮机就发不出足够的电。
+
+这里也可以说 won't produce，为什么？看最后的「提升」。
+
+**记住这个小规则:**
+
+- 想用 couldn't 之前问自己：我是在讲现在成立的事实，还是在讲设想？讲事实用 can't。
+
+2. If the school bus doesn't arrive on time, our team **can't** reach the stadium before the match starts.
+   如果校车没有准时到，我们队就无法在比赛开始前赶到体育场。
+
+相关条目:[恶劣天气里用 in：in bad weather](#s-in-bad-weather) —— 同一段复述里的另一处 solar panels can't work well。 · [主语是一样东西或一件事，动词加 -s：One of … has / which makes](#s-one-of-has) · [导致某事发生：cause + 东西 + to + 动词原形](#s-cause-to-do) · [通过做某事：By + -ing 开头](#s-by-doing) · [英语大数字按三位分节：seventy-five thousand](#s-big-numbers-thousand) —— 同一段口语复述里的另外几处。 · [给地球供能：太阳能、风能与核能](#o-powering-the-planet) —— 这段发言改好后的全文。
+
+**提升:也可以这样说**
+
+这一页不看也没关系，是让你多知道一点的。
+
+- 在 if + 现在时的句子里，主句用 **can't** 和 **won't** 两个都对。
+- **can't** 强调「没有能力做到」：*If the wind doesn't blow, the turbines can't produce enough energy.*
+- **won't** 强调「结果不会发生」：*If the wind doesn't blow, the turbines won't produce enough energy.*
+- 你原句里用来讲太空发电站设想的 *it could provide…* 用得很好，讲设想时继续放心用 could / would。
+
+---
+
+<a id="s-cause-to-do"></a>
+## 导致某事发生：cause + 东西 + to + 动词原形
+
+- 日期:2026-12-17
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> In Japan, the tsunami caused the nuclear plant broken by the giant tsunami, and it released substantial amounts of radioactive materials, which harmed the ocean.
+
+这是新能源口语复述里讲核能安全隐患时举的福岛例子。
+
+👍 **做得好:**
+
+- 后半句 **released substantial amounts of radioactive materials, which harmed the ocean** 用词准确又高级，清楚说出了事故后果。
+
+**问题:**
+
+- ❌ [结构] **caused the nuclear plant broken by the giant tsunami** → **caused the nuclear plant to break down**。说「A 导致 B 发生某个动作」，用 cause + B + to + 动词原形，不用 broken by…（而且前面已经说过一次 tsunami 了）。
+
+一步一步看:
+
+- 第 1 步:先找清楚谁导致了什么：the Fukushima tsunami（海啸）导致 the nuclear plant（核电站）出了故障。
+- 第 2 步:说「机器或电站出故障、坏掉」，用短语 **break down**。
+- 第 3 步:套进 cause + 东西 + to + 动词原形：**caused the nuclear plant to break down**。
+- 第 4 步:去掉末尾重复的 by the giant tsunami，句子一下子就顺畅了。
+
+**改好的句子:**
+
+1. In Japan, the Fukushima tsunami **caused** the nuclear plant **to break down**, and it released substantial amounts of radioactive materials, which harmed the ocean.
+   在日本，福岛海啸导致核电站发生故障，释放出大量放射性物质，危害了海洋。
+
+**记住这个小规则:**
+
+- 用 cause 说「导致某人或某物发生某个动作」时，问自己：后面是不是写成 cause + 东西 + to + 动词原形？
+
+2. Last winter, the heavy snow **caused** the school **to close** for two days, and it blocked several main roads near our town.
+   去年冬天，大雪导致学校停课了两天，还堵住了我们镇附近的几条主干道。
+
+相关条目:[通过做某事：By + -ing 开头](#s-by-doing) · [主语是一样东西或一件事，动词加 -s：One of … has / which makes](#s-one-of-has) · [讲事实用 can't，讲设想才用 could](#s-cant-vs-couldnt) · [英语大数字按三位分节：seventy-five thousand](#s-big-numbers-thousand) · [恶劣天气里用 in：in bad weather](#s-in-bad-weather) —— 同一段口语复述里的另外五处。 · [给地球供能：太阳能、风能与核能](#o-powering-the-planet) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-by-doing"></a>
+## 通过做某事：By + -ing 开头
+
+- 日期:2026-12-17
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> Maybe used in some combination of all these energy, we may find ways to reduce and eliminate our dependence on fossil fuels.
+
+这是新能源口语复述的最后一句总结：呼应开头，提出综合使用多种能源的办法。
+
+👍 **做得好:**
+
+- 结尾回扣了开头提到的化石燃料问题，结构非常完整。
+- **reduce and eliminate our dependence on fossil fuels**（减少并消除对化石燃料的依赖）用词精准又自然。
+
+**问题:**
+
+- ❌ [结构] **Maybe used in some combination of all these energy** → **By using a combination of all these energy sources**。想在句子开头说「通过做某事」，用 By + 动词-ing，后面紧跟做事的人（we）。
+
+一步一步看:
+
+- 第 1 步:先看谁来做这件事：逗号后面是 **we**（我们），是我们去「使用」这些能源，不是「被使用」。
+- 第 2 步:英文里说「通过做某事」，固定用 **By + -ing**：把 used in 改成 **By using**。
+- 第 3 步:all these 后面要跟复数名词：把 all these energy 改成 **all these energy sources**（所有这些能源）。
+
+**改好的句子:**
+
+1. **By using** a combination of all these energy sources, we may find ways to reduce and eliminate our dependence on fossil fuels.
+   通过综合使用所有这些能源，我们也许能找到办法减少并消除对化石燃料的依赖。
+
+**记住这个小规则:**
+
+- 想把「通过做某事」放在句子开头时，问自己：我是不是用 By + -ing 开头，而且后面的主语就是做事的人？
+
+2. **By using** a mix of flashcards and short stories, we may find ways to remember new English words more easily.
+   通过结合抽认卡和短篇故事，我们也许能找到更轻松记住新英语单词的办法。
+
+相关条目:[导致某事发生：cause + 东西 + to + 动词原形](#s-cause-to-do) · [主语是一样东西或一件事，动词加 -s：One of … has / which makes](#s-one-of-has) · [讲事实用 can't，讲设想才用 could](#s-cant-vs-couldnt) · [英语大数字按三位分节：seventy-five thousand](#s-big-numbers-thousand) · [恶劣天气里用 in：in bad weather](#s-in-bad-weather) —— 同一段口语复述里的另外五处。 · [给地球供能：太阳能、风能与核能](#o-powering-the-planet) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-big-numbers-thousand"></a>
+## 英语大数字按三位分节：seventy-five thousand
+
+- 日期:2026-12-17
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> One of the world's largest solar panels have the capacity to generate adequate power for 700… 30… 50,000 people.
+
+这是新能源口语复述里报出太阳能发电站供电人数的一句（原文数据是 75,000 人）。
+
+👍 **做得好:**
+
+- 数字卡壳时没有直接跳过，而是坚持想把数据说完整，这是复述里很好的习惯。
+
+**问题:**
+
+- ❌ [搭配] **700… 30… 50,000** → **seventy-five thousand**。英文大数字每三位一分节（看逗号），按 thousand 来读和写，不经过中文的「万」。75,000 是七十五个千，不是 750,000（差了十倍）。
+
+一步一步看:
+
+- 第 1 步:先在脑子里给数字打上逗号：**75,000**。逗号后面有三个 0，这个逗号就是 **thousand**。
+- 第 2 步:只看逗号前面的数：**75** = **seventy-five**。
+- 第 3 步:拼在一起读：**seventy-five thousand**（75,000 = 七万五千）。
+- 第 4 步:对比一下多一个 0 的 **750,000**：逗号前面是 750，所以读 **seven hundred and fifty thousand**（七十五万）。
+
+**改好的句子:**
+
+1. One of the world's largest solar plants has the capacity to generate adequate power for **seventy-five thousand** people.
+   世界上最大的太阳能发电站之一，有能力为七万五千人提供充足的电力。
+
+**记住这个小规则:**
+
+- 读或写大数字前问自己：逗号前面是多少个 thousand？直接说「那个数 + thousand」，别先换算成中文的「万」。
+
+2. The new city library has enough space to hold **seven hundred and fifty thousand** books for local readers.
+   我们城市的新图书馆有足够的空间，能为当地读者存放七十五万本书。
+
+相关条目:[主语是一样东西或一件事，动词加 -s：One of … has / which makes](#s-one-of-has) —— 同一句话里的 has。 · [讲事实用 can't，讲设想才用 could](#s-cant-vs-couldnt) · [导致某事发生：cause + 东西 + to + 动词原形](#s-cause-to-do) · [通过做某事：By + -ing 开头](#s-by-doing) · [恶劣天气里用 in：in bad weather](#s-in-bad-weather) —— 同一段口语复述里的另外几处。 · [给地球供能：太阳能、风能与核能](#o-powering-the-planet) —— 这段发言改好后的全文。
+
+---
+
+<a id="s-in-bad-weather"></a>
+## 恶劣天气里用 in：in bad weather
+
+- 日期:2026-12-17
+- 掌握:会写
+- 类型:句子
+
+**我的原句:**
+
+> This is primarily because the cost of building solar panels is still very high, and solar panels couldn't work well on bad weather, such as on cloudy, rainy, and snowy days.
+
+这是新能源口语复述里解释太阳能为何占比还很低的一句话。
+
+👍 **做得好:**
+
+- **This is primarily because …** 用来解释主要原因，非常地道，很有 B2 水平。
+- 后面说到具体哪几天时用了 **on cloudy, rainy, and snowy days**，这里的 on 完全用对了！
+
+**问题:**
+
+- ❌ [介词] **on bad weather** → **in bad weather**。说「在某种天气里」固定用 in（in bad weather、in cold weather）；说到具体某一天（days）才用 on。
+
+一步一步看:
+
+- 第 1 步:先看介词后面的词：前面是 **weather**（天气），后面是 **days**（日子）。
+- 第 2 步:「在坏天气里」是固定搭配，用 **in**：**in bad weather**。
+- 第 3 步:「在阴天、雨天、雪天」后面有 days，具体某一天用 **on**：**on cloudy, rainy, and snowy days**。
+- 第 4 步:句中的 couldn't 顺手改成 **can't**（讲现在成立的事实）。
+
+**改好的句子:**
+
+1. This is primarily because the cost of building solar panels is still very high, and solar panels can't work well **in bad weather**, such as **on cloudy, rainy, and snowy days**.
+   这主要是因为建造太阳能电池板的成本仍然很高，而且太阳能电池板在恶劣天气下（比如阴天、雨天和雪天）无法很好地工作。
+
+**记住这个小规则:**
+
+- 写天气前的介词时问自己：后面是 weather 还是 days？weather 用 in，days 用 on。
+
+2. This is mainly because outdoor sports can be unsafe, and our football team can't train well **in bad weather**, such as **on windy, rainy, and foggy days**.
+   这主要是因为户外运动可能不安全，而且我们的足球队在恶劣天气下（比如大风天、雨天和雾天）没法好好训练。
+
+相关条目:[讲事实用 can't，讲设想才用 could](#s-cant-vs-couldnt) —— 同一句里的 can't。 · [主语是一样东西或一件事，动词加 -s：One of … has / which makes](#s-one-of-has) · [导致某事发生：cause + 东西 + to + 动词原形](#s-cause-to-do) · [通过做某事：By + -ing 开头](#s-by-doing) · [英语大数字按三位分节：seventy-five thousand](#s-big-numbers-thousand) —— 同一段口语复述里的另外几处。 · [给地球供能：太阳能、风能与核能](#o-powering-the-planet) —— 这段发言改好后的全文。
